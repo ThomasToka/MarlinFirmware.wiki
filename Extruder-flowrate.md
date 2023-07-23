@@ -42,6 +42,6 @@ Secondly it tested if the set flowrate will survive a reboot
 - check what value before reboot is visible
 - check what value after reboot is visible
 
-before reboot 95%
-after reboot 100%
+before reboot 95%<br>
+after reboot 100%<br>
 
