@@ -21,7 +21,7 @@ go to your screen firwmare folder and execute the script.
 
 compare the md5sums with the example:
 
-`PS C:\Users\master\Desktop\Test> .\md5sums.ps1`
+`PS C:\Users\master\Desktop\Test> .\md5sums.ps1`<br>
 `File: C:\Users\master\Desktop\Test\md5sums.ps1`
 `MD5: cfbcc0dd5c0202f965e8dae8a25a3a71`
 
