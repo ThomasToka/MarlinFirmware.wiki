@@ -51,3 +51,7 @@ The flow percentage will survive a reboot after the Marlin PR was corrected.
 Sidenote: If you only sent for example M221 S85 in the gcode and never enter the adjust menu and leave it. Your M221 will not survive a reboot. But if you do a M500 after the usage of a gcode with for example M221 S85 then it will be saved as default.
 
 SO TAKE CARE if you sent M221 over a gcode and then save your setting. M221 will be also saved now!!!
+
+You can reset your flowrate over touch on Ready -> In/Out -> Extruder Flowrate
+
+It will also be saved to eeprom there!
