@@ -1,6 +1,6 @@
 I did some tests as the question came up if the Extruder Flowrate will be set on the adjust page if
 - the page was entered and left
-- what happens if a flow change is in the gcode of the printed file
+- what happens if a flow change is in the gcode of the printed file and changed on the adjust page
 
 i did the following:
 
