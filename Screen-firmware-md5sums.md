@@ -4,20 +4,20 @@ Go to your Screen firmware folder.
 
 Download the m5sums.ps1 script from here:
 
-
+https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/md5sums.ps1
 
 open powershell.
 
 go to your screen firwmare folder and execute the script.
-`PS C:\Users\master\Desktop\Test> dir`
+`PS C:\Users\master\Desktop\Test> dir`<br>
 
-    `Directory: C:\Users\master\Desktop\Test`
+    `Directory: C:\Users\master\Desktop\Test`<br>
 
-`Mode                 LastWriteTime         Length Name`
-`----                 -------------         ------ ----`
-`d----          23.07.2023    14:26                DWIN_SET`
-`d----          23.07.2023    14:26                private`
-`-a---          23.07.2023    14:23            779 md5sums.ps1`
+`Mode                 LastWriteTime         Length Name`<br>
+`----                 -------------         ------ ----`<br>
+`d----          23.07.2023    14:26                DWIN_SET`<br>
+`d----          23.07.2023    14:26                private`<br>
+`-a---          23.07.2023    14:23            779 md5sums.ps1`<br>
 
 compare the md5sums with the example:
 
