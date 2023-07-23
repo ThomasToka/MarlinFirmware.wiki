@@ -25,4 +25,4 @@ execute the script:
 `PS F:> .\md5sums_compare.ps1`<br>
 `No changes detected in file MD5 sums.`<br>
 
-in case of a fault file you will receive a corresponding hint which file is demaged.
+in case of a faulty file you will receive a corresponding hint which file is demaged.
