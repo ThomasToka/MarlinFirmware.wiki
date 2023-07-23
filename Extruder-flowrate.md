@@ -6,7 +6,7 @@ i did the following:
 
 - set 85% flow in gcode right after purge line:
 
-`G1 X3.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line`\n
+`G1 X3.4 Y20 Z0.28 F1500.0 E30 ;Draw the second line`<br>
 `G92 E0 ;Reset Extruder`
 `M221 S85`
 
