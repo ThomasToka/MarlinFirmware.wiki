@@ -36,7 +36,7 @@ i did the following:
 `Send: M221`<br>
 `Recv: echo:E0 Flow: 95%`<br>
 
-Secondly it tested if the set flowrate will survive a reboot without pushing the back button:
+Secondly i tested if the set flowrate will survive a reboot without pushing the back button:
 
 - 85% in gcode after purge line
 - let the code go through
