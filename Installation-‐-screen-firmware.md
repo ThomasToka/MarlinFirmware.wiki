@@ -36,3 +36,7 @@ To update the touchscreen you need to have a micro sd card.
 - turn printer off, take the micro sd card out, start printer testwise, if it works, turn printer off, close the display, you are ready.
 - if your dacai started correctly directly. turn printer off, take the micro sd card out, start printer testwise, if it works, turn printer off, close the display, you are ready.
 - never pull the display while printer is on!
+
+In case of a black screen.
+- you probably not downloded the right files
+- you can verify your screen firmeware files md5sums with this https://github.com/ThomasToka/MarlinFirmware/wiki/Screen-firmware-md5sums
