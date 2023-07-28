@@ -5,7 +5,7 @@ It is advisable to use an SD card that has a total capacity of less than 64GB. I
 If the capacity of the card is larger than 8GB, create a partition on your SD card. 2GB partitions work well.
 The card should be formatted as FAT32 with a 4096 unit size.
 
-## Preparing the card(s);
+## Preparing the card(s)
 ### Windows Users;
 Open Disk Management, if your card has no partitions it may look something like this.
 
@@ -37,7 +37,7 @@ You should now have a 2GB partition on your card which is visible in File Explor
 ![image](https://github.com/ThomasToka/MarlinFirmware/assets/65873121/f24b4c2b-5df4-4f0e-90e2-0c0a57dfa655)
 
 
-## Touchscreen Firmware;
+## Touchscreen Firmware
 **!!!!!!! DO NOT TURN YOUR PRINTER OFF WHILST FLASHING THE SCREEN !!!!!!!**
 
 **!!!!!!! NEVER REMOVE THE SCREEN CABLE WHILST THE PRINTER IS SWITCHED ON !!!!!!!**
