@@ -1,42 +1,94 @@
-Touchscreen firmware:
-DWIN (DWIN_SET folder) and Dacai (private folder) displays are supported.
+## SD Card
+To update the screen firmware, you will need a microSD card which is inserted into a slot on the screen's board. Some disassembly is required.
 
-To update the touchscreen you need to have a micro sd card.
+It is advisable to use an SD card that has a total capacity of less than 64GB. It is best to use a card smaller than 32GB.
+If the capacity of the card is larger than 8GB, create a partition on your SD card. 2GB partitions work well.
+The card should be formatted as FAT32 with a 4096 unit size.
 
-- format your micro sd card as fat32 with 4096 unit size with max. 8GB partition size (i use 2gb partitions for my flash cards..)
-- unpack the delivered zip file on the micro sd card
-- you will have two folders in the root directory of your sd card. "DWIN_SET" and "private", for simplicity we copy both versions on the sd card
-- only one is needed depending on your display. DWIN or Dacai.. But they dont interfere and the display picks the right one for the flash
-- so you dont even need to know which display exactly you have
-- turn your printer off
-- take the display off
-- unscrew the four screws at the back of the display
-- take the display out of the frame
-- put the micro sd card into the small cardreader slot on the back of the display
-- connect the display with the cable
-- important: during flashing please dont turn your printer off!
-- turn your printer on
-- the flash process will start on the display. "SD Card Process" is visible or simply the "Version of the display".
-- your screen will be upside down during the upgrade.
-- you will see that the files are loaded.. it takes a while
-- after flashing it depends on your display, some displays start directly, but fail, later more.. read on..
-- some display stay in the blue screen (no death screen like windows, the flashing process is just blue..)
-- some start directly even with the micro sd in the display. dont forget to take this out. otherwise your printer will start flashing again on next boot.
+## Preparing the card(s);
+### Windows Users;
+Open Disk Management, if your card has no partitions it may look something like this.
 
-- on dwin you will see "END !" at the top where "SD Card Process" is shown
-- it shows the files flashed. with rc1 we have: 1 .cfg, 1 code file, 3 .bin, 1 .hzk, 17 .icl
-- turn printer off, take the micro sd card out, start printer testwise, if it works, turn printer off, close the display, you are ready.
-- never pull the display while printer is on!
+![image](https://github.com/ThomasToka/MarlinFirmware/assets/65873121/e8d63cee-0af9-4e3a-940b-cb9fbad72165)
 
-- on dacai you see blue background and red scrolling files that are loaded.. there are a bunch so i wont list..
-- every file is loaded and shows 100% if the file is uploaded correctly.
-- at the end you will se "update finished"
-- most dacais cant start directly, but the try to. so you will see the usual "bricked creality" logo
-- dont hasitate all went good
-- turn printer off, take the micro sd card out, start printer testwise, if it works, turn printer off, close the display, you are ready.
-- if your dacai started correctly directly. turn printer off, take the micro sd card out, start printer testwise, if it works, turn printer off, close the display, you are ready.
-- never pull the display while printer is on!
+Delete the existing volume
 
-In case of a black screen.
-- you probably not downloded the right files
-- you can verify your screen firmeware files md5sums with this https://github.com/ThomasToka/MarlinFirmware/wiki/Screen-firmware-md5sums
+![image](https://github.com/ThomasToka/MarlinFirmware/assets/65873121/453cb7f7-aeb7-428b-b6f5-bf923823bc2b)
+
+On the now unallocated space, create a new simple volume
+
+![image](https://github.com/ThomasToka/MarlinFirmware/assets/65873121/ec507566-62ee-4538-b578-0bbc92f8af9d)
+
+In the wizard, set the volume size to 2048, assign the drive a letter and format with the following settings;
+
+File System: FAT32
+
+Allocation Unit Size: 4096
+
+Volume Label: Set your own name, or leave as default 'New Volume'
+
+Perform a quick format: Yes
+
+![image](https://github.com/ThomasToka/MarlinFirmware/assets/65873121/8ee95952-f579-4811-9cf3-51571f46e4a0)
+
+
+You should now have a 2GB partition on your card which is visible in File Explorer
+
+![image](https://github.com/ThomasToka/MarlinFirmware/assets/65873121/f24b4c2b-5df4-4f0e-90e2-0c0a57dfa655)
+
+
+## Touchscreen Firmware;
+**!!!!!!! DO NOT TURN YOUR PRINTER OFF WHILST FLASHING THE SCREEN !!!!!!!**
+
+**!!!!!!! NEVER REMOVE THE SCREEN CABLE WHILST THE PRINTER IS SWITCHED ON !!!!!!!**
+
+
+Download the ZIP archive from Git. This will be named something similar to; Ender-3S1-3S1_Pro_HighSpeed_E3S1PROFORKBYTT_V003_fixed.zip
+
+https://github.com/ThomasToka/MarlinFirmware/releases
+
+If you cannot find the file, click 'Show all <N> assetts>
+
+Inside the ZIP will be two folders; DWIN_SET and private
+
+The 'DWIN_SET' folder is for DWIN displays and the 'private' folder is for Dacai displays.
+
+You do not need to know which display you have as the display will pick the correct folder for its type and they will not interfere with one another. 
+
+Move both of these folders to the root of your new partition on the microSD card.
+
+![image](https://github.com/ThomasToka/MarlinFirmware/assets/65873121/a2a7cb9f-21f7-4162-ba21-ead88e78b42a)
+
+Turn the printer off
+
+Take the display off, this is held on with pegs so firmly hold the screen and slide it upwards to disconnect it. If your printer is new, this may be a little stiff.
+
+Unplug the cable from the display and remove the 4 hex screws from the back of each corner of the display.
+
+Take the display out of its frame. At the top, you will see a microSD card slot, place your prepared microSD card into the slot.
+
+Connect the cable back to the display
+
+Turn on your printer
+
+The flashing process will start. Your screen will be upside down during this process.
+
+If you have a Dacai display, you will see a blue background with red scrolling text showing which files are loaded with a percentage.
+
+If you have a DWIN display once the flashing is complete you will see "END !" at the top where "SD Card Process" is shown.
+
+Once flashing is complete, there are a few scenarios that may happen;
+* Some displays stay on the blue flashing process screen
+* Some will reboot and start directly
+* Some will reboot and get stuck on the "bricked Creality logo" and just display dots, where the Creality logo is drawn onto the screen in an animation.
+
+Turn the printer off and remove the microSD card. This is an important step, if you leave the card in the display, each time you reboot the screen will carry out a firmware update.
+
+Once you have turned the printer off and removed the microSD card, the next time you start your printer it should now boot onto the usual screen. Give the printer time to turn on, it may pause on the "bricked Creality logo" momentarily but be patient.
+
+If your printer has booted fine, turn it back off and reassemble the screen.
+
+To confirm the successful installation, visit the printer's About page. You will see the version number as well as "-byTT".
+
+
+If you are having problems, double-check the firmware you have downloaded and ensure it is correct.
