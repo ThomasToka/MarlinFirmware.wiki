@@ -7,8 +7,7 @@ Alternatively, you can visit the printer's About page where you should see eithe
 
 ## SD Card
 To update the board firmware, you will need to insert an SD card into the card reader on the front panel of the printer.
-To update the screen firmware, you will need a microSD card which is inserted into a slot on the screen's board. Some disassembly is required.
-Note: You can use a microSD and a microSD to SD card adapter so you only need one card to perform this task.
+Note: You can use a microSD and a microSD to SD card adapter
 
 It is advisable to use an SD card that has a total capacity of less than 64GB. It is best to use a card smaller than 32GB.
 If the capacity of the card is larger than 8GB, create a partition on your SD card. 2GB partitions work well.
