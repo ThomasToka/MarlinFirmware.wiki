@@ -11,4 +11,4 @@ It accepts simple gcode like:
 `M420 S1 ; Enable Leveling with 10mm fading height`<br>
 `M500 ; Save settings`<br>
 
-You can alos put your steps, mesh, speeds, etc in it.
+You can also put your steps, mesh, speeds, etc in it.
