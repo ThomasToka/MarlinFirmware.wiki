@@ -2,7 +2,7 @@ This is a way to check if your files are valid.
 
 Go to your Screen firmware folder.
 
-Download the m5sums.ps1 script and the acutal md5sums.txt to your screen firmware micro sd from here:
+Download the m5sums.ps1 script and the actual md5sums.txt to your screen firmware micro sd from here:
 
 https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/md5sums_compare.ps1<br>
 https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/md5sums.txt
