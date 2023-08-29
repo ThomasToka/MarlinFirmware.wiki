@@ -28,9 +28,12 @@ After:
 
 ### Cura 5.4:
 
-- add a postprocessing script:
+- add the new thumbnail script to your scripts folder under C:\Users\YOURUSER\AppData\Roaming\cura\5.4\scripts
 
-![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/bffe8f90-1ed8-4f82-8ce9-d92697b1d453)
+- add the new thumbnail generating script to your postprocessing of your gcode file:
+
+![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/2f5903c6-56e2-4b50-ba77-c4d2ff23e89d)
+
 
 ### Creality Slicer 4.8.x
 
