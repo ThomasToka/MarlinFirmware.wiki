@@ -29,6 +29,7 @@ After:
 ### Cura 5.4:
 
 - add the new thumbnail script to your scripts folder under C:\Users\YOURUSER\AppData\Roaming\cura\5.4\scripts
+  the script is here: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_Thumbnail.py
 
 - add the new thumbnail generating script to your postprocessing of your gcode file:
 
