@@ -10,7 +10,7 @@ This is how you make it work:
 
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/d8a81698-ae5e-4b35-b139-c8f26592ec75)
 
-- in the generated gcode file delete the first 3 Lines so the embedded jpg is in the first line:
+- in the generated gcode file delete the first 2 lines and the empty lines also so the embedded jpg is in the first line:
 
 Before:
 ```
