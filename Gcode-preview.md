@@ -10,11 +10,6 @@ This is how you make it work:
 
 - install python 3 over the Windows App Store
 
-- open a cmd with admin rights and install "Pillow" with "pip install Pillow"
-
-![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/afe10689-b161-4e84-b2a8-bc7605d8a29b)
-
-
 - download the gcode manipulation script and put it in "C:\Users\YOURUSER\AppData\Roaming\PrusaSlicer\scripts"
   
   the script is here: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_prusa_thumbnail.py
