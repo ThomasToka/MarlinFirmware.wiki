@@ -27,11 +27,6 @@ This is how you make it work:
 
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/ec382517-9752-4c5b-8d11-0cd87030df3c)
 
-
-- under 
-
-
-
 ### Cura 5.4:
 
 - add the new thumbnail script to your scripts folder under C:\Users\YOURUSER\AppData\Roaming\cura\5.4\scripts.
