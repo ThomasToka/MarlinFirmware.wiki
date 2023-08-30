@@ -10,7 +10,7 @@ This is how you make it work:
 
 - install python 3 over the Windows App Store
 
-- open a cmd with admin rights and install "pillow" with "pip install Pillow"
+- open a cmd with admin rights and install "Pillow" with "pip install Pillow"
 
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/afe10689-b161-4e84-b2a8-bc7605d8a29b)
 
