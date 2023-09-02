@@ -1,7 +1,5 @@
 As of v008 E3S1PROFORKBYTT supports gcode preview with 250 x 250 px.
 
-THIS SITE IS IN PROGRESS!! I WILL UPDATE IT ON RELEASE DAY WITH THE LAST DEVELOPMENTS!!!
-
 This is how you make it work:
 
 ### Prusaslicer:
