@@ -1,6 +1,17 @@
 As of v008 E3S1PROFORKBYTT supports gcode preview with 250 x 250 px.
 
-This is how you make it work:
+The dacai displays need once a update with crealities F28 firmware. Including the firmware.zlib file in the root directory of the screen micro sd card. Instructions are:
+
+With this release it is mandatory for dacai users to update once to the creality release 28 cause the delivered firmware.zlib file needs to be installed in order to support gcode preview. With this also the sound toggle will be activated. So a fair deal to do it once.
+
+I have uploaded the file here: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/Ender-3S1_Pro_HWv24S1_301_SWV2.0.8.28F4_F401_FDM_LASER.zip
+
+Update the screen once (do not forget the firmware.zlib in the root of your sd card, it is important), then proceed with my firmware.
+
+
+
+
+This is how you make the gcode preview work in your slicer so it is persistant in your generated gcode files:
 
 ### Prusaslicer:
 
