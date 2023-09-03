@@ -21,6 +21,11 @@ This is how you make it work:
 
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/ec382517-9752-4c5b-8d11-0cd87030df3c)
 
+Example for copy and paste (change accordingly for your user and python3.exe folder):
+```
+"C:\Users\YOURUSER\AppData\Local\Microsoft\WindowsApps\python3.exe" "C:\Users\YOURUSER\AppData\Roaming\PrusaSlicer\scripts\E3S1PROFORKBYTT_prusa_thumbnail.py"
+```
+
 ### Cura 5.4:
 
 - "YOURUSER" is a placeholder for your real Windows User in the following. Change it to your user.
