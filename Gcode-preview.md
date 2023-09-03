@@ -1,6 +1,6 @@
-As of v008 E3S1PROFORKBYTT supports gcode preview with 250 x 250 px.
+**As of v008 E3S1PROFORKBYTT supports gcode preview with 250 x 250 px.**
 
-The dacai displays need once a update with crealities F28 firmware. Including the firmware.zlib file in the root directory of the screen micro sd card. Instructions are:
+The dacai displays need once a update with crealities "private" folder of the 2.0.8.28 firmware. Including the **firmware.zlib** file in the root directory of the screen micro sd card. Instructions are:
 
 With this release it is mandatory for dacai users to update once to the creality release 28 cause the delivered firmware.zlib file needs to be installed in order to support gcode preview. With this also the sound toggle will be activated. So a fair deal to do it once.
 
@@ -13,7 +13,7 @@ Update the screen once (do not forget the firmware.zlib in the root of your sd c
 
 This is how you make the gcode preview work in your slicer so it is persistant in your generated gcode files:
 
-### Prusaslicer:
+**### Prusaslicer:**
 
 - "YOURUSER" is a placeholder for your real Windows User in the following. Change it to your user.
 
@@ -37,7 +37,7 @@ Example for copy and paste (change accordingly for your user and python3.exe fol
 "C:\Users\YOURUSER\AppData\Local\Microsoft\WindowsApps\python3.exe" "C:\Users\YOURUSER\AppData\Roaming\PrusaSlicer\scripts\E3S1PROFORKBYTT_prusa_thumbnail.py"
 ```
 
-### Cura 5.4:
+**### Cura 5.4:**
 
 - "YOURUSER" is a placeholder for your real Windows User in the following. Change it to your user.
 
@@ -51,7 +51,7 @@ Example for copy and paste (change accordingly for your user and python3.exe fol
 
 
 
-### Creality Slicer 4.8.x
+**### Creality Slicer 4.8.x**
 
 - open the generating script of the thumbnails under C:\Program Files\Creality Slicer 4.8.2\plugins\CrealityThumbnail\CrealityOutputDevice.py with your favorite editor with administrator rights.
 
