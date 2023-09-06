@@ -85,4 +85,26 @@ Picture out of a text editor:
 
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/b625cc3a-3e3f-45d7-85d5-eb94fd25ca78)
 
+**### Orca Slicer:**
 
+- "YOURUSER" is a placeholder for your real Windows User in the following. Change it to your user.
+
+- install python 3 over the Windows App Store
+
+- download the gcode manipulation script and put it in "C:\Users\YOURUSER\AppData\Roaming\OrcaSlicer\user\default\process"
+  
+  the script is here: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_orcaslicer_thumbnail.py
+
+- under Printer Settings -> Basic information -> Advanced set the following:
+
+![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/85f97a68-1c8e-4c92-9e40-ae031e6128c2)
+
+- under Others set the postprocessing script:
+
+![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/b492f15e-ef31-43e3-8508-5debc23c6271)
+
+
+Example for copy and paste (change accordingly for your user and python3.exe folder):
+```
+"C:\Users\YOURUSER\AppData\Local\Microsoft\WindowsApps\python3.exe" "C:\Users\YOURUSER\AppData\Roaming\OrcaSlicer\user\default\process\E3S1PROFORKBYTT_orcaslicer_thumbnail.py"
+```
