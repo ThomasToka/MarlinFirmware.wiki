@@ -108,3 +108,32 @@ Example for copy and paste (change accordingly for your user and python3.exe fol
 ```
 "C:\Users\YOURUSER\AppData\Local\Microsoft\WindowsApps\python3.exe" "C:\Users\YOURUSER\AppData\Roaming\OrcaSlicer\user\default\process\E3S1PROFORKBYTT_orcaslicer_thumbnail.py"
 ```
+
+**### Super Slicer:**
+
+- "YOURUSER" is a placeholder for your real Windows User in the following. Change it to your user.
+
+- install python 3 over the Windows App Store
+
+- download the gcode manipulation script and put it in "C:\Users\YOURUSER\AppData\Roaming\SuperSlicer"
+  
+  the script is here: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_superslicer_thumbnail.py
+
+- under Printer Settings -> General -> Firmware -> G-code flavor set the following:
+
+![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/56988ff5-0d3f-4957-9524-854d8be7ff1b)
+
+- under Printer Settings -> General -> Thumbnail set the following:
+
+![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/9356f8d1-865a-4bed-b101-045320b6c297)
+
+
+- under Print-Settings -> Output Options -> Post-processing script set the postprocessing script:
+
+![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/6be80ce2-caaf-4262-93fa-6e24c269498d)
+
+
+Example for copy and paste (change accordingly for your user and python3.exe folder):
+```
+"C:\Users\YOURUSER\AppData\Local\Microsoft\WindowsApps\python3.exe" "C:\Users\YOURUSER\AppData\Roaming\SuperSlicer\E3S1PROFORKBYTT_superslicer_thumbnail.py"
+```
