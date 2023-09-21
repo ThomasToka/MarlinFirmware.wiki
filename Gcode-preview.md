@@ -106,7 +106,8 @@ Picture out of a text editor:
 
 - under Others set the postprocessing script:
 
-![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/b492f15e-ef31-43e3-8508-5debc23c6271)
+![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/ef06d12f-1f23-4fa0-a6ae-3b054da56fe3)
+
 
 
 Example for copy and paste (change accordingly for your user and python3.exe folder):
