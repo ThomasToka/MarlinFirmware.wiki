@@ -1,0 +1,20 @@
+1. Move all the wheels on the bed to compress the springs fully, until you cannot turn them anymore, but do not force them or you can break them
+2. Back each out 1.5 - 2 turns
+3. Turn on machine
+4. Warm the bed to the temp you are using or 60 C
+5. Warm the nozzle to the temp you are using or 200 C
+6. Wait 10-15 minutes after everything is to temp
+7. Home Z (ready > home button between up and down)
+8. Go into manual level (do not go into CR touch)
+9. Adjust z offset on point 1
+10. Go into manual CR touch level and adjust until the points are all close (ignore the center)
+11. Run the autorun on the CR touch a few times and watch the numbers. They should stay close to each other and not jump around by large margins
+12. Home Z (ready > home button between up and down)
+13. Go into manual level (do not go into CR touch)
+14. Adjust z offset on point 1
+15. Go into auto level and run it
+16. Go and print what you are printing (I suggest printing 3D Benchy (at least the first 4 layers) and checking the words on the bottom to verify your z offset)
+
+
+
+(Will be working on getting screenshots)
