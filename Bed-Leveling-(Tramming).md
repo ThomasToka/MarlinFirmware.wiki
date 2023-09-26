@@ -1,6 +1,6 @@
 1. Move all the wheels on the bed to compress the springs fully, until you cannot turn them anymore, but do not force them or you can break them
 2. Back each out 1.5 - 2 turns
-3. Turn on machine
+3. Turn on machine (You can start here if you have leveled / trammed while doing 1 and 2 before)
 4. Warm the bed to the temp you are using or 60 C
 5. Warm the nozzle to the temp you are using or 200 C
 6. Wait 10-15 minutes after everything is to temp
