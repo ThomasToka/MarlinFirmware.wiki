@@ -1,5 +1,7 @@
 **As of v008 E3S1PROFORKBYTT supports gcode preview with 250 x 250 px.**
 
+** Gcode preview is only possible if you print from SD. It does not work by desing if you print from a serial sender like Octoprint **
+
 The dacai displays need once a update with crealities "private" folder of the 2.0.8.28 firmware. Including the **firmware.zlib** file in the root directory of the screen micro sd card. Instructions are:
 
 With this release it is mandatory for dacai users to update once to the creality release 28 cause the delivered firmware.zlib file needs to be installed in order to support gcode preview. With this also the sound toggle will be activated. So a fair deal to do it once.
