@@ -7,8 +7,7 @@
 7. Home Z (ready > home button between up and down)
 8. Go into manual level (do not go into CR touch)
 9. Adjust z offset on point 1 using the paper trick or a feeler gauge of 0.1 mm
-10. Go into manual CR touch level and adjust until the points (there should only be 5) are all close to each other (ignore the center).
-    You can click each corner point as you turn the wheels to check. Start with the highest or lowest corner.
+10. Go into manual CR touch level and adjust until the points (there should only be 5) are all close to each other (ignore the center). You can click each corner point as you turn the wheels to check. Start with the highest or lowest corner.
 11. Run the autorun on the CR touch a few times and watch the numbers. They should stay close to each other and not jump around by large margins
 12. Home Z (ready > home button between up and down)
 13. Go into manual level (do not go into CR touch)
