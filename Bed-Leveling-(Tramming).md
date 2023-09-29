@@ -46,4 +46,5 @@ Adjust the z offset until you barely feel any resistance on the paper as you pul
 ![IMG_20230929_172643745](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/fcac98ae-efcf-41c5-a67e-a1715959a9c8)
 ![IMG_20230929_173402541](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/c5405a08-fc20-4a05-a071-4c4ba1b35538)
 
-16. Go and print what you are printing. I suggest printing 3D Benchy (https://www.thingiverse.com/thing:763622) (at least the first 4 layers) and checking the words on the bottom to verify your z offset.
+16. Go and print what you are printing. I suggest printing 3D Benchy (https://www.thingiverse.com/thing:763622) (at least the first 4 layers) and checking the words on the bottom to verify your z offset. Below is a example of the z offset being perfect. You may see the lines in the first layer. You should be able to catch your finger nail in the lettering.
+![IMG_20230929_175854293](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/6e6e7991-4b34-43d6-9bf1-2ee86125d97d)
