@@ -6,21 +6,29 @@
 3. Turn on machine (You can start here if you have leveled / trammed while doing 1 and 2 before)
 
 4. Warm the bed to the temp you are using or 60 C
-5. Warm the nozzle to the temp you are using or 200 C
-
-(You can click on the blue numbers on the home screen to set the temps)
+5. Warm the nozzle to the temp you are using or 200 C (You can click on the blue numbers on the home screen to set the temps)
 ![IMG_20230929_163048995](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/63e9f6c6-47f5-4194-ae28-014ff01fc216)
 ![IMG_20230929_163244563](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/7a542323-2eda-4651-9823-2fd0da4a23c6)
 
 6. Wait 10-15 minutes after everything is to temp
 
 7. Home Z (ready > home button between up and down)
+![IMG_20230929_164555421](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/fd675fd6-5514-4d03-98b9-9d06d83d5470)
+![IMG_20230929_164744690](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/7a3fdc79-a772-4845-a2ec-276579862019)
 
 8. Go into manual level (do not go into CR touch)
+![IMG_20230929_164705497](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/81dbfcce-d4de-4778-9395-103d38dbf971)
+![IMG_20230929_164709074](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/1df1926f-40ea-4fc4-9976-c2dd1a5dee68)
+![IMG_20230929_164712362](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/66d702d7-cfa7-406e-bde7-2c57f8b8d131)
 
 9. Adjust z offset on point 1 using the paper trick or a feeler gauge of 0.1 mm
+![IMG_20230929_164721540](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/ddbf41e5-5fb7-48c8-a6bc-b9ead0b1b450)
+![IMG_20230929_164744690](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/d91bb3ca-4e6e-4a3f-9c5f-ea9b94631127)
 
-10. Go into manual CR touch level and adjust until the points (there should only be 5) are all close to each other (ignore the center). You can click each corner point as you turn the wheels to check. Start with the highest or lowest corner.
+10. Go into manual CR touch level and adjust until the points (there should only be 5) are all close to each other (ignore the center). You can click each corner point as you turn the wheels to check. Start with the highest or lowest corner. Spend as much time on this as possible to get the 4 corner points as close as possible. This will pay off when going to print.
+![IMG_20230929_164857613](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/957a2d3f-ecda-4a66-800c-b525ce9767f0)
+![IMG_20230929_164901798](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/e202c9c1-c841-4b9b-93f3-ebe15e9859c1)
+![IMG_20230929_165008290](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/0402648b-3214-4045-9958-ba82ce7c7e54)
 
 11. Run the autorun on the CR touch a few times and watch the numbers. They should stay close to each other and not jump around by large margins
 
