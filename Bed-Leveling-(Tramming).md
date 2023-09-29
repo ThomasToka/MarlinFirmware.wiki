@@ -47,7 +47,3 @@ Adjust the z offset until you barely feel any resistance on the paper as you pul
 ![IMG_20230929_173402541](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/c5405a08-fc20-4a05-a071-4c4ba1b35538)
 
 16. Go and print what you are printing. I suggest printing 3D Benchy (https://www.thingiverse.com/thing:763622) (at least the first 4 layers) and checking the words on the bottom to verify your z offset.
-
-
-
-(Will be working on getting screenshots)
