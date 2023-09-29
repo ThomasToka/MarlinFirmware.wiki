@@ -24,6 +24,7 @@
 
 9. Adjust z offset on point 1 using the paper trick or a feeler gauge of 0.1 mm
 ![IMG_20230929_164721540](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/ddbf41e5-5fb7-48c8-a6bc-b9ead0b1b450)
+Adjust the z offset until you barely feel any resistance on the paper as you pull on it while keeping it straight.
 ![IMG_20230929_164744690](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/d91bb3ca-4e6e-4a3f-9c5f-ea9b94631127)
 
 10. Go into manual CR touch level and adjust until the points (there should only be 5) are all close to each other (ignore the center). You can click each corner point as you turn the wheels to check. Start with the highest or lowest corner. Spend as much time on this as possible to get the 4 corner points as close as possible. This will pay off when going to print.
