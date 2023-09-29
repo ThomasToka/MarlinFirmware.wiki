@@ -3,10 +3,10 @@
 
 2. Back each out 1.5 - 2 turns
 
-3. Turn on machine (You can start here if you have leveled / trammed while doing 1 and 2 before)
+3. Turn on machine. You can start here if you have leveled / trammed while doing 1 and 2 before.
 
 4. Warm the bed to the temp you are using or 60 C
-5. Warm the nozzle to the temp you are using or 200 C (You can click on the blue numbers on the home screen to set the temps)
+5. Warm the nozzle to the temp you are using or 200 C. You can click on the blue numbers on the home screen to set the temps.
 ![IMG_20230929_163048995](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/63e9f6c6-47f5-4194-ae28-014ff01fc216)
 ![IMG_20230929_163244563](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/7a542323-2eda-4651-9823-2fd0da4a23c6)
 
@@ -27,13 +27,13 @@
 Adjust the z offset until you barely feel any resistance on the paper as you pull on it while keeping it straight.
 ![IMG_20230929_164744690](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/d91bb3ca-4e6e-4a3f-9c5f-ea9b94631127)
 
-10. Go into manual CR touch level and run "autorun". Adjust until the points (there should only be 5) are all close to each other (ignore the center). You can click each corner point as you turn the wheels to check. Start with the highest or lowest corner. Spend as much time on this as possible to get the 4 corner points as close as possible. This will pay off when going to print. Click one corner and adjust it as needed. You might want to click the corner again before any changes if the number it reads is far off of what it was before you clicked the corner the first time. Go to the next corner, and next in clockwise or counter clockwise until you make it back to the last corner you turned a wheel on without turning the other three. The adjustments as you go will get smaller and smaller as you go along.
+10. Go into manual CR touch level and run "autorun". Adjust until the points (there should only be 5) are all close to each other (ignore the center). You can click each corner point as you turn the wheels to check. Start with the highest or lowest corner. Spend as much time on this as possible to get the 4 corner points as close as possible. This will pay off when going to print. Click one corner, adjust it as needed, and click it again to check. You might want to click the corner again before any changes if the number it reads is far off of what it was before you clicked the corner. Go to the next corner and next in clockwise or counter clockwise fashion until you make it back to the last corner you turned a wheel on without turning the other three. The adjustments as you go will get smaller and smaller as you go along.
 ![IMG_20230929_164857613](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/957a2d3f-ecda-4a66-800c-b525ce9767f0)
 ![IMG_20230929_164901798](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/e202c9c1-c841-4b9b-93f3-ebe15e9859c1)
 ![IMG_20230929_165008290](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/0402648b-3214-4045-9958-ba82ce7c7e54)
 ![IMG_20230929_171548868](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/41c359ef-577f-4e69-9524-d0893d91fb89) 
 
-11. Run the autorun on the CR touch a few times and watch the numbers. They should stay close to each other and not jump around by large margins. They will change every single time you run the autorun, but as long as they stay close, then you should be good to go.
+11. Run the autorun on the CR touch a few times and watch the numbers. They should stay close to each other and not jump around by large margins. They will change every single time you run the autorun, but as long as they stay close you should be good to go.
 
 12. Home Z (ready > home button between up and down)
 
@@ -44,8 +44,9 @@ Adjust the z offset until you barely feel any resistance on the paper as you pul
 15. Go into auto level and run it
 ![IMG_20230929_172638856](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/cb0fcfbf-a257-4141-a1b4-a027d4dc5d33)
 ![IMG_20230929_172643745](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/fcac98ae-efcf-41c5-a67e-a1715959a9c8)
+![IMG_20230929_173402541](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/c5405a08-fc20-4a05-a071-4c4ba1b35538)
 
-16. Go and print what you are printing. I suggest printing 3D Benchy (at least the first 4 layers) and checking the words on the bottom to verify your z offset.
+16. Go and print what you are printing. I suggest printing 3D Benchy (https://www.thingiverse.com/thing:763622) (at least the first 4 layers) and checking the words on the bottom to verify your z offset.
 
 
 
