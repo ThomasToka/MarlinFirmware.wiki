@@ -14,7 +14,7 @@
 
 7. Home Z (ready > home button between up and down)
 ![IMG_20230929_164555421](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/fd675fd6-5514-4d03-98b9-9d06d83d5470)
-![IMG_20230929_164744690](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/7a3fdc79-a772-4845-a2ec-276579862019)
+![IMG_20230929_164600264](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/2f932399-c63e-47cf-8d10-034548c64e2e)
 
 8. Go into manual level (do not go into CR touch)
 ![IMG_20230929_164705497](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/81dbfcce-d4de-4778-9395-103d38dbf971)
