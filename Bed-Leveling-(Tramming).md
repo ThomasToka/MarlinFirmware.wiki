@@ -7,6 +7,7 @@
 
 4. Warm the bed to the temp you are using or 60 C
 5. Warm the nozzle to the temp you are using or 200 C
+
 (You can click on the blue numbers on the home screen to set the temps)
 ![IMG_20230929_163048995](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/63e9f6c6-47f5-4194-ae28-014ff01fc216)
 ![IMG_20230929_163244563](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/7a542323-2eda-4651-9823-2fd0da4a23c6)
