@@ -61,5 +61,5 @@ Examples y margin:
 
 - minimum possible 0 y offset margins:
 
-![home_offset_min_margin_0yoffset](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/ae832f65-239e-4c88-8882-d2f9ffbf1e6d)
+![home_offset_min_offsets_0yoffset](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/0e84e25f-bdcb-4de9-9a8d-d066430c4318)
 
