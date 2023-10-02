@@ -25,36 +25,42 @@ Examples y margin:
 - in case of stock: 235-41.8=193 -> 235-193=42
 - in case of 0 y offset: 235-0=235 -> 235-235=0 -> but here i lifted it to min 10 so we have a little bit safety.
 
-## Stock Cr-Touch position:
+## Stock Cr-Touch home position:
 
 ![home_offset_stock_position](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/b64f05ee-d533-4239-b32d-5a23bade25dd)
 
 
 - Stock x margin:
 
-![home_offset_x_stock](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/b0445e65-0bf6-4a74-81c7-7b2c72c6db6e)
+![home_offset_x_margin_stock](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/052e0b94-d138-4d65-9ca0-f12f7e4dfe82)
 
 - Stock y margin:
 
-![home_offset_y_stock](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/8a799510-2add-44c9-b9b6-6afe17fc269a)
+![home_offset_min_margin_0yoffset](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/c0b06b57-615b-489a-a280-0313c60afeab)
+
 
 - minimum possible stock margins:
 
-![home_offset_min_margin_stock](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/20903698-58b4-4f0a-b319-d3dfb8bfb17f)
+![home_offset_min_margin_stock](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/f2dfcb98-b1ad-4641-9410-55ac500c0b11)
 
 
-## 0 y offset margin:
 
-![home_offset_center_0yoffset](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/e79051f9-3391-4d5a-8ea0-b4f07d4eeb44)
+## 0 y offset CR-Touch home position:
+
+![home_offset_0yoffset_position](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/d4dde220-684d-46fa-b919-cd0ab21164f5)
+
 
 - 0 y offset x margin:
 
-![home_offset_x_0yoffset](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/eae25cec-2607-49fc-8122-b3090cd535e7)
+![home_offset_x_margin_0yoffset](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/04ae26d1-45ba-4242-aeec-4bf840967a82)
+
 
 - o y offset y margin:
 
-![home_offset_y_0yoffset](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/3597abd5-ce33-48bb-908d-83aa35a5e1b4)
+![home_offset_y_margin_0yoffset](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/ba970c33-901d-49f1-9972-acb4103dec76)
+
 
 - minimum possible 0 y offset margins:
 
-![home_offset_min_offsets_0yoffset](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/6277e641-1808-433f-a339-6afcc3b5548c)
+![home_offset_min_margin_0yoffset](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/ae832f65-239e-4c88-8882-d2f9ffbf1e6d)
+
