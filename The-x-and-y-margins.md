@@ -31,17 +31,17 @@ Examples y margin:
 
 - Stock x margin:
 
-![home_offset_x_margin_stock](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/052e0b94-d138-4d65-9ca0-f12f7e4dfe82)
+![home_offset_x_margin_stock](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/6aa5f7dc-cabe-4f9e-ae1d-ee60e7bff308)
 
 - Stock y margin:
 
-![home_offset_min_margin_0yoffset](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/c0b06b57-615b-489a-a280-0313c60afeab)
+![home_offset_y_margin_stock](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/38d666e8-8160-4524-ac81-08d4e6722b3c)
+
 
 
 - minimum possible stock margins:
 
 ![home_offset_min_margin_stock](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/f2dfcb98-b1ad-4641-9410-55ac500c0b11)
-
 
 
 ## 0 y offset CR-Touch home position:
