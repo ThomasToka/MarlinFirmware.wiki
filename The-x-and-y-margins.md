@@ -1,4 +1,4 @@
-As of v012 E3S1PROFORKBYTT is cablable of independant dynamic margins.
+As of v012 E3S1PROFORKBYTT is cabable of independant dynamic margins.
 
 This means that you can set the margins to the maximum value that your hardware allows under accounting of the probe offsets.
 
