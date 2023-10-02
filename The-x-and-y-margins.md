@@ -27,8 +27,7 @@ Examples y margin:
 
 ## Stock Cr-Touch home position:
 
-![home_offset_stock_position](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/b64f05ee-d533-4239-b32d-5a23bade25dd)
-
+![home_offset_home_position_stock](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/6092e500-6cbe-4dc9-96db-364b548c1cc6)
 
 - Stock x margin:
 
