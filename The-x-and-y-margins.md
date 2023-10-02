@@ -53,7 +53,7 @@ Examples y margin:
 ![home_offset_x_margin_0yoffset](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/04ae26d1-45ba-4242-aeec-4bf840967a82)
 
 
-- o y offset y margin:
+- 0 y offset y margin:
 
 ![home_offset_y_margin_0yoffset](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/ba970c33-901d-49f1-9972-acb4103dec76)
 
