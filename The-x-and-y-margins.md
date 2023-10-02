@@ -9,7 +9,7 @@ Y_MAX_POS = 235
 X_BED_SIZE = 235
 Y_BED_SIZE = 235
 ```
-To account a min margin the following maths is used:
+To calculate a min margin the following maths is used:
 
 ## x margin
 X_MAX_POS - probe_offset_x = max_reachable_point_x -> X_BED_SIZE - max_reachable_point_x = min_x_margin
