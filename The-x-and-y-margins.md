@@ -31,12 +31,11 @@ Examples y margin:
 
 - Stock x margin:
 
-![home_offset_x_margin_stock](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/6aa5f7dc-cabe-4f9e-ae1d-ee60e7bff308)
+![home_offset_y_margin_stock](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/38d666e8-8160-4524-ac81-08d4e6722b3c)
 
 - Stock y margin:
 
-![home_offset_y_margin_stock](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/38d666e8-8160-4524-ac81-08d4e6722b3c)
-
+![home_offset_x_margin_stock](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/6aa5f7dc-cabe-4f9e-ae1d-ee60e7bff308)
 
 
 - minimum possible stock margins:
