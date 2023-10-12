@@ -24,7 +24,7 @@
 
 9. Adjust z offset on point 1 using the paper trick or a feeler gauge of 0.1 mm
 ![IMG_20230929_164721540](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/ddbf41e5-5fb7-48c8-a6bc-b9ead0b1b450)
-Adjust the z offset until you barely feel any resistance on the paper as you pull on it while keeping it straight.
+Press the up arrow on 0.05 until you can see space between the bed and nozzle. Slide the paper under the nozzle and press the down on 0.05 or 0.01 while moving the paper. Adjust the z offset until you feel slight resistance on the paper as you pull on it while keeping it straight.
 ![IMG_20230929_164744690](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/d91bb3ca-4e6e-4a3f-9c5f-ea9b94631127)
 
 10. Go into manual CR touch level and run "autorun". Adjust until the points (there should only be 5) are all close to each other (ignore the center). You can click each corner point as you turn the wheels to check. Start with the highest or lowest corner. Spend as much time on this as possible to get the 4 corner points as close as possible. This will pay off when going to print. Click one corner, adjust it as needed, and click it again to check. You might want to click the corner again before any changes if the number it reads is far off of what it was before you clicked the corner. Go to the next corner and next in clockwise or counter clockwise fashion until you make it back to the last corner you turned a wheel on without turning the other three. The adjustments will get smaller and smaller as you go along.
