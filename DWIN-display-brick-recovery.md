@@ -4,7 +4,7 @@ To recover the DWIN display from a brick use the following instructions:
 - copy both files inside the DWIN_SET folder:
 
 https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/T5L_OS_DGUS2_V10(no%20RX8130).BIN
-https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/T5L_UI_DGUS2_V43_20211021.zip (unpack this and put the bin into the DWIN_SET folder)
+https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/T5L_UI_DGUS2_V43_20211021.zip (unpack this and put the bin also into the DWIN_SET folder)
 
 - start your printer
 
