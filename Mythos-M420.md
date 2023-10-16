@@ -20,8 +20,8 @@ this is how it is described in the firmware:
 we use #define RESTORE_LEVELING_AFTER_G28 .
 
 - this means that the state of autoleveling (enabled or disabled) is restored automatically after a G28 run to the state it was before the G28 run.
-- this means that if your autoleveling was enabled before issuing G28 it will be enabled after the G28 run
-- this means that if your autoleveling was disabled before issuing G28 it will be disabled after the G28 run
+- this means that if your autoleveling was enabled before issuing G28 it will be enabled after the G28 run.
+- this means that if your autoleveling was disabled before issuing G28 it will be disabled after the G28 run.
 
 now what does this mean for these 3 questions: 
 
@@ -31,7 +31,7 @@ a) why dont we use "#define ENABLE_LEVELING_AFTER_G28" to enable leveling always
 
 b) do i have to put "M420 S1 Z10" (enable leveling with Z10 as the fade height in mm) or "M420 S1" (enabling leveling with the default fade height of 5mm)
 
---> Answer: To ensure that your leveling is enabled you should add one of those two "M420 S1 Z10" or "M420 S1"
+--> Answer: To ensure that your leveling is enabled you should add one of those two "M420 S1 Z10" or "M420 S1".
 
 c) do i have to add "G29" to my start gcode right after G28 and not M420 S1?
 
