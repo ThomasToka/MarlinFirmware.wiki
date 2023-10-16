@@ -29,7 +29,7 @@ a) Why dont we use "#define ENABLE_LEVELING_AFTER_G28" to enable leveling always
 
 --> Answer: Its important to only enable bedleveling for printing and not for calibration tasks. So if we would always enable leveling certain calibrations would not be possible.
 
-b) Do i have to put "M420 S1 Z10" (enable leveling with Z10 as the fade height in mm) or "M420 S1" (enabling leveling with the default fade height of 5mm)
+b) Do i have to put "M420 S1 Z10" (enable leveling with Z10 as the fade height in mm) or "M420 S1" (enabling leveling with the default fade height of 5mm)?
 
 --> Answer: To ensure that your leveling is enabled you should add one of those two "M420 S1 Z10" or "M420 S1".
 
