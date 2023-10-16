@@ -19,7 +19,7 @@ this is how it is described in the firmware:
 
 we use #define RESTORE_LEVELING_AFTER_G28 .
 
-- this means that the state of autoleveling (enabled or disabled) is restored automatically after a G28 run to the state it was before.
+- this means that the state of autoleveling (enabled or disabled) is restored automatically after a G28 run to the state it was before the G28 run.
 - this means that if your autoleveling was enabled before issuing G28 it will be enabled after the G28 run
 - this means that if your autoleveling was disabled before issuing G28 it will be disabled after the G28 run
 
