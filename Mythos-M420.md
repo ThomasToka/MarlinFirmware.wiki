@@ -5,7 +5,7 @@ Basics:
 - G28 disables automatic bedleveling (abl and ubl) by design
 - our firmware is compiled with "#define RESTORE_LEVELING_AFTER_G28"
 
-this is how it is described in the firmware:
+This is how it is described in the firmware:
 
 ```
 /**
