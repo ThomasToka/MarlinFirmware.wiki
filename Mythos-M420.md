@@ -35,4 +35,4 @@ b) do i have to put "M420 S1 Z10" (enable leveling with Z10 as the fade height i
 
 c) do i have to add "G29" to my start gcode right after G28 and not M420 S1?
 
---> Answer: This your decision. If you add G29 a autoleveling run will be initiated before each print and the leveling will be enabled with this also. Every bed needs about 10minutes to expand fully. And that is how you should make your mesh. Doing a G29 right after heatup is not the best method to generate a mesh. So cant recommend the G29 method. My preferred method is to use M420 like described in b) and only do the mesh on calibration and enable it while printing.
+--> Answer: This your decision. If you add G29 a autoleveling run will be initiated before each print and the leveling will be enabled with this also. Every bed needs about 10minutes to expand fully. And that is how you should make your mesh. Doing a G29 right after heatup is not the best method to generate a mesh. So i cant recommend the G29 method. My preferred method is to use M420 like described in b) and only do the mesh on calibration and enable it while printing.
