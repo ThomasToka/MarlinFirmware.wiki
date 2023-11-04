@@ -106,12 +106,19 @@ Picture out of a text editor:
 
 - download the gcode manipulation script and put it in "C:\Users\YOURUSER\AppData\Roaming\OrcaSlicer\user\default\process"
   
-  OrcaSlicer up to 1.7: the script is here: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_orcaslicer_thumbnail.py  
-  OrcaSlicer as of 1.8: the script is here: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_orcaslicer_v18_thumbnail.py
+  OrcaSlicer up to 1.7: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_orcaslicer_thumbnail.py  
+  OrcaSlicer as of 1.8: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_orcaslicer_v18_thumbnail.py
 
 - under Printer Settings -> Basic information -> Advanced set the following:
 
+Orca Slicer up to v1.7:
+
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/85f97a68-1c8e-4c92-9e40-ae031e6128c2)
+
+Orca Slicer as of v1.8:
+
+![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/675bca07-27d2-4330-ba25-db65587d1c42)
+
 
 - under Others set the postprocessing script:
 
