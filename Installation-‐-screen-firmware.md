@@ -1,3 +1,14 @@
+## Identifying your display manufacturer
+
+Ender 3S1 Pro an Plus are delivered with two kinds of displays. DACAI and DWIN.
+
+Identifying is easy. The DWIN has a "box" on the backside.
+
+![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/430570f7-b5d6-4bc9-b8fd-a00c1ca33078)
+left: Dacai right: DWIN
+
+If you  have a Dacai display and have not yet installed the Creality F28 stock screen firmware with the firmware.zlib you need to install it once before doing the screen update to the E3S1PROFORKBYTT Screen firmware. Read the instructions in the installation.txt.
+
 ## SD Card
 To update the screen firmware, you will need a microSD card which is inserted into a slot on the screen's board. Some disassembly is required.
 
