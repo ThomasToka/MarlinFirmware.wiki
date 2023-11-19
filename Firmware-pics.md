@@ -3,6 +3,7 @@ I made some pics of the firmware to have an impression what has been changed.
 Sorry for the bad quality.
 
 ![home_E3S1PROFORKBYTT_v018](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/d5f1ef3f-f9ec-4231-9ab9-810d71083772)
+![gcode_preview_E3S1PROFORKBYTT_v018](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/04fcc3fc-e388-4ec9-bda9-f302f938c3c9)
 ![cardreader_files_and_folders_E3S1PROFORKBYTT_v018](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/9c365010-9370-4555-ae02-9f3e4c17a1c6)
 ![cardreader_folders_E3S1PROFORKBYTT_v018](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/af7a9101-6243-4f1c-a551-cbc9691834a8)
 ![inout_E3S1PROFORKBYTT_v018](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/2421ce9e-cc4e-445d-bc76-54b392db78f0)
