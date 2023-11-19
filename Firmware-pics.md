@@ -1,0 +1,28 @@
+I made some pics of the firmware to have an impression what has been changed.
+
+Sorry for the bad quality.
+
+![home_E3S1PROFORKBYTT_v018](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/d5f1ef3f-f9ec-4231-9ab9-810d71083772)
+![cardreader_files_and_folders_E3S1PROFORKBYTT_v018](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/9c365010-9370-4555-ae02-9f3e4c17a1c6)
+![cardreader_folders_E3S1PROFORKBYTT_v018](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/af7a9101-6243-4f1c-a551-cbc9691834a8)
+![inout_E3S1PROFORKBYTT_v018](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/2421ce9e-cc4e-445d-bc76-54b392db78f0)
+![manual_E3S1PROFORKBYTT_v018](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/8599440e-a3da-41fa-a38a-0f5529049e74)
+![device_E3S1PROFORKBYTT_v018](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/4870442c-5af5-4bbb-86d8-acf09735ead1)
+![7x7_mesh_running_E3S1PROFORKBYTT_v018](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/ffa0ea70-4648-4a35-a160-618e43058b59)
+![7x7_mesh_E3S1PROFORKBYTT_v018](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/d8fedab1-df63-42f0-8858-7a1071592d0b)
+![5x5_mesh_E3S1PROFORKBYTT_v018](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/b67d7579-f882-4559-982d-56b119504cbc)
+![10x10_mesh_E3S1PROFORKBYTT_v018](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/2008dc7c-671e-435c-9f00-8cc2a0d3e745)
+![crtouch_tramming_E3S1PROFORKBYTT_v018](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/b87043bc-a5b9-48a2-b2b5-815734adf01c)
+![manual_tramming_E3S1PROFORKBYTT_v018](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/5f09f53b-530b-4634-97d4-15139a5f918d)
+![probe_offsets_E3S1PROFORKBYTT_v018](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/8699d508-52d3-4dd6-9b1a-c376a65f8bb3)
+![motion_E3S1PROFORKBYTT_v018](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/2d4d72da-ffb1-48b0-911e-f9b51d6dd738)
+![offsetrouting_E3S1PROFORKBYTT_v018](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/ed6fcdc7-3521-47b3-bffe-e45a025fc13d)
+![pidrouting_E3S1PROFORKBYTT_v018](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/e7f0cb01-9787-463a-b87e-de51395787e5)
+![hotbed_autopid_E3S1PROFORKBYTT_v018](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/e99a603a-8e41-4691-942d-76702eeb512a)
+![hotendautopid_E3S1PROFORKBYTT_v018](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/72c13fe2-8b4c-468f-b856-43a37ccb29f6)
+![inout_E3S1PROFORKBYTT_v018](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/9e6d0979-accd-4263-a3cb-b12102e414d5)
+![home_offset_calibration_E3S1PROFORKBYTT_v018](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/57d4e455-db67-449a-8936-e210ab0829bd)
+![manual_pid_E3S1PROFORKBYTT_v018](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/0300c863-d836-427f-a570-8be78d2734d3)
+![adv_set_E3S1PROFORKBYTT_v018](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/6fa80b84-93c5-4ac7-93b5-eb1a5dabff88)
+![acceleration_E3S1PROFORKBYTT_v018](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/fed57417-9e1e-4005-bf6d-682d21f78712)
+![about_E3S1PROFORKBYTT_v018](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/42beedde-83f6-44f3-8a9b-c82f52b3b9bc)
