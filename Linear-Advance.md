@@ -15,3 +15,7 @@ Here are example settings for a basic calibration:
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/56000b19-ef3a-469a-833b-bc8662efdc20)
 
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/0ca38560-5b02-4155-8133-f076fe79ab55)
+
+The generated pattern is here:
+
+https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/LinearAdvance_Ender3S1Pro_E3S1PROFORKBYTT_kfactor.gcode
