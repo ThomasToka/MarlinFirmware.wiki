@@ -8,7 +8,7 @@ https://marlinfw.org/tools/lin_advance/k-factor.html
 
 Here are example settings for a basic calibration:
 
-![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/bd061f94-e129-4b18-a365-6a7a6dd57f7e)
+![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/562ee1ab-4bcf-4e1e-aa54-e52318fbfb5d)
 
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/5eacfb34-e9b1-4cb5-ae07-81b42d957eb8)
 
