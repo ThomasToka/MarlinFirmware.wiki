@@ -12,7 +12,7 @@ Here are example settings for a basic calibration:
 
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/4d43915b-8d2a-46db-959b-5da58019e241)
 
-![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/56000b19-ef3a-469a-833b-bc8662efdc20)
+![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/7b1aa029-b74c-4405-8147-143b9e533e98)
 
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/0ca38560-5b02-4155-8133-f076fe79ab55)
 
