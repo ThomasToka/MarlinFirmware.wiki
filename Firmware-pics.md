@@ -23,6 +23,7 @@ Sorry for the bad quality.
 ![hotendautopid_E3S1PROFORKBYTT_v018](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/72c13fe2-8b4c-468f-b856-43a37ccb29f6)
 ![inout_E3S1PROFORKBYTT_v018](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/9e6d0979-accd-4263-a3cb-b12102e414d5)
 ![adv_set_E3S1PROFORKBYTT_v018](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/6fa80b84-93c5-4ac7-93b5-eb1a5dabff88)
+![display_settings_E3S1PROFORKBYTT_v018](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/41d670d4-5d74-48b0-9c85-c68896ee46b1)
 ![motion_E3S1PROFORKBYTT_v018](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/2d4d72da-ffb1-48b0-911e-f9b51d6dd738)
 ![acceleration_E3S1PROFORKBYTT_v018](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/fed57417-9e1e-4005-bf6d-682d21f78712)
 ![about_E3S1PROFORKBYTT_v018](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/42beedde-83f6-44f3-8a9b-c82f52b3b9bc)
