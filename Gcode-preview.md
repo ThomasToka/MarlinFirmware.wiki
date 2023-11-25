@@ -159,3 +159,28 @@ Example for copy and paste (change accordingly for your user and python3.exe fol
 ```
 "C:\Users\YOURUSER\AppData\Local\Microsoft\WindowsApps\python3.exe" "C:\Users\YOURUSER\AppData\Roaming\SuperSlicer\E3S1PROFORKBYTT_superslicer_thumbnail.py"
 ```
+
+### Appendix of the findings i made during the development:
+
+added 11. November 2023:
+
+i shed some light on the address space of the gcode preview function.
+
+first: the address space for "display icons" is 120KB for a single or all of those icons. we use only one of this kind -the gcode preview- picture so we would have theoretically 120KB (120000bytes)
+creality placed this icon on address 0xB000. right at the end of the space. here a little visualisation is handy:
+```
+our address space is 0x0000 to 0xFFFF
+
+0x0000   0x40C6   0x6003   0x7000   0xA000   0xB000             0xFFFF
+|-------|-------|--------|--------|--------|--------------------|
+        ~7.81KB    ~4.0KB   12.0KB   4.0KB           ~20.0KB
+```
+
+second: creality did not add any check in their class to check the preview image size. this leads to the situation that too big preview images overflow the display. by design the display then overwrites this bytes from the beginn so from 0x0000.. this leads to overwriting used addresses what we have seen on some users display after for example loading a falsely generated png image from prusa slicer
+
+third: i will move the gcode display icon to address 0xA000 adding 4KB more space for it
+
+fourth: i added a "load check" for the gcode preview image with a size of 24500 (we could 24575 bytes exactly. but a little headroom is always good) bytes. with address 0XB000 20479 bytes were possible.. bigger preview images will simply not be loaded and the default icon appears.
+
+we have this "myth" then also catched with concrete numbers and a definition of what happens and why
+
