@@ -166,7 +166,7 @@ added 11. November 2023:
 
 i shed some light on the address space of the gcode preview function.
 
-first: the address space for "display icons" is 120KB for a single or all of those icons. we use only one of this kind -the gcode preview- picture so we would have theoretically 120KB (120000bytes)
+first: the address space for "display overlays" is 120KB for a single or all of those icons. we use only one of this kind -the gcode preview- picture so we would have theoretically 120KB (120000bytes)
 creality placed this icon on address 0xB000. right at the end of the space. here a little visualisation is handy:
 ```
 our address space is 0x0000 to 0xFFFF
