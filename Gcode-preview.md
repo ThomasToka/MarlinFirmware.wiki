@@ -23,11 +23,20 @@ This is how you make the gcode preview work in your slicer so it is persistant i
 
 - download the gcode manipulation script and put it in "C:\Users\YOURUSER\AppData\Roaming\PrusaSlicer\scripts"
   
-  the script is here: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_prusa_thumbnail.py
+  the script for version 2.6.x is here: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_prusa_thumbnail.py
+
+  the script for version 2.7.x is here: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_prusa_v27_thumbnail.py
+
 
 - in Printer Settings -> General set the following:
 
+Prusa Slicer 2.6.x
+
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/b83195c5-6859-41d7-a15a-b6ac2640d71c)
+
+Prusa Slicer 2.7.x
+
+![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/ec10abee-f6b3-4816-b08d-a6d122b8aa9d)
 
 
 - under Print Settings -> Output settings set the following:
