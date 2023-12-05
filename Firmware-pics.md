@@ -4,6 +4,8 @@ Sorry for the bad quality.
 
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/4d22f9ad-930d-4497-b1bc-128be57039a7)
 
+![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/51fde128-9722-4b32-be30-265c34a96ea0)
+
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/fa3400e9-ccfc-4e44-9654-4d0496db4ab2)
 
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/68c73776-812b-4484-9bc5-8d9bfa559ff7)
