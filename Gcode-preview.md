@@ -182,13 +182,13 @@ i shed some light on the address space of the gcode preview function.
 
 first: the address space for "display overlays" is 120KB for a single or all of those icons. we use only one of this kind -the gcode preview- picture so we would have theoretically 120KB (120000bytes)
 creality placed this icon on address 0xB000. right at the end of the space. here a little visualisation is handy:
-
+```
 our address space is 0x0000 to 0xFFFF
 
 0x0000   0x40C6   0x6003   0x7000   0xA000   0xB000             0xFFFF
 |-------|-------|--------|--------|--------|--------------------|
         ~7.81KB    ~4.0KB   12.0KB   4.0KB           ~20.0KB
-
+```
 
 second: creality did not add any check in their class to check the preview image size. this leads to the situation that too big preview images overflow the display. by design the display then overwrites this bytes from the beginn so from 0x0000.. this leads to overwriting used addresses what we have seen on some users display after for example loading a falsely generated png image from prusa slicer
 
