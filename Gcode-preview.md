@@ -30,13 +30,13 @@ for Prusa Slicer 2.7:
 
 - download the gcode manipulation script and put it in "C:\Users\YOURUSER\AppData\Roaming\PrusaSlicer\scripts"
   
-E3S1PROFORKBYTT up to v022
+E3S1PROFORKBYTT up to v022:
 
   the script for version 2.6.x is here: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_prusa_thumbnail.py
 
   the script for version 2.7.x is here: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_prusa_v27_thumbnail.py
 
-E3S1PROFORKBYTT as of v023
+E3S1PROFORKBYTT as of v023:
 
   the script for version 2.7.x is here: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_printdata_prusaslicer_v27_thumbnail.py
 
@@ -49,7 +49,6 @@ Prusa Slicer 2.6.x
 Prusa Slicer 2.7.x
 
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/ec10abee-f6b3-4816-b08d-a6d122b8aa9d)
-
 
 - under Print Settings -> Output settings set the following:
 
