@@ -56,7 +56,7 @@ Prusa Slicer 2.7.x
 
 Example for copy and paste (change accordingly for your user and python3.exe folder):
 ```
-"C:\Users\YOURUSER\AppData\Local\Microsoft\WindowsApps\python3.exe" "C:\Users\YOURUSER\AppData\Roaming\PrusaSlicer\scripts\E3S1PROFORKBYTT_prusa_thumbnail.py"
+"C:\Users\YOURUSER\AppData\Local\Microsoft\WindowsApps\python3.exe" "C:\Users\YOURUSER\AppData\Roaming\PrusaSlicer\scripts\E3S1PROFORKBYTT_printdata_prusaslicer_v27_thumbnail.py"
 ```
 
 Sometimes Prusa makes the image for the thumbnail too big, file byte size. To help with this you can use a 1x1 pixel image to remove the background bed, which decreases the size of the generated thumbnail by a substantial amount. You can get this 1x1 pixel image here: https://github.com/ThomasToka/MarlinFirmware/blob/553a54ae4e9c2e1b01a47d55a67426968901d2f7/bed.png
@@ -83,7 +83,10 @@ E3S1PROFORKBYTT as of v023:
 
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/e4834c3c-342e-400c-a660-e93c1ce1f15f)
 
-
+Example for copy and paste (change accordingly for your user and python3.exe folder):
+```
+"C:\Users\YOURUSER\AppData\Local\Microsoft\WindowsApps\python3.exe" "C:\Users\YOURUSER\AppData\Roaming\cura\5.5\scripts\E3S1PROFORKBYTT_printdata_cura_v5_thumbnail.py"
+```
 
 **### Creality Slicer 4.8.x**
 
@@ -160,7 +163,7 @@ Orca Slicer as of v1.8:
 
 Example for copy and paste (change accordingly for your user and python3.exe folder):
 ```
-"C:\Users\YOURUSER\AppData\Local\Microsoft\WindowsApps\python3.exe" "C:\Users\YOURUSER\AppData\Roaming\OrcaSlicer\user\default\process\E3S1PROFORKBYTT_orcaslicer_thumbnail.py"
+"C:\Users\YOURUSER\AppData\Local\Microsoft\WindowsApps\python3.exe" "C:\Users\YOURUSER\AppData\Roaming\OrcaSlicer\user\default\process\E3S1PROFORKBYTT_printdata_orcaslicer_v18_thumbnail.py"
 ```
 
 **### Super Slicer:**
