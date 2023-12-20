@@ -1,5 +1,7 @@
 **As of v008 E3S1PROFORKBYTT supports gcode preview with 250 x 250 px.**
 
+**As of v023 E3S1PROFORKBYTT print data is shown on the mainsite if the new preview script is used.**
+
 **Gcode preview is only possible if you print from SD. It does not work "by design" if you print from a serial sender like Octoprint.**
 
 The dacai displays need once a update with crealities "private" folder of the 2.0.8.28 firmware. Including the **firmware.zlib** file in the root directory of the screen micro sd card. Instructions are:
@@ -28,10 +30,15 @@ for Prusa Slicer 2.7:
 
 - download the gcode manipulation script and put it in "C:\Users\YOURUSER\AppData\Roaming\PrusaSlicer\scripts"
   
+E3S1PROFORKBYTT up to v022
+
   the script for version 2.6.x is here: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_prusa_thumbnail.py
 
   the script for version 2.7.x is here: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_prusa_v27_thumbnail.py
 
+E3S1PROFORKBYTT as of v023
+
+  the script for version 2.7.x is here: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_printdata_prusaslicer_v27_thumbnail.py
 
 - in Printer Settings -> General set the following:
 
@@ -59,13 +66,19 @@ See below on how to set the image in Prusa.
 ![image](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/94e8e1bc-f988-4983-a154-3dbbd1a01695)
 
 
-**### Cura 5.4:**
+**### Cura 5.x:**
 
 - "YOURUSER" is a placeholder for your real Windows User in the following. Change it to your user.
 
 - add the new thumbnail script to your scripts folder under C:\Users\YOURUSER\AppData\Roaming\cura\5.4\scripts.
 
+E3S1PROFORKBYTT up to v022:
+
   the script is here: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_Thumbnail.py
+
+E3S1PROFORKBYTT as of v023:
+
+  the script is here: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_printdata_cura_v5_thumbnail.py
 
 - add the new thumbnail generating script to your postprocessing of your gcode file:
 
@@ -119,9 +132,16 @@ Picture out of a text editor:
 
 
 - download the gcode manipulation script and put it in "C:\Users\YOURUSER\AppData\Roaming\OrcaSlicer\user\default\process"
+
+E3S1PROFORKBYTT up to v022:
   
   OrcaSlicer up to 1.7: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_orcaslicer_thumbnail.py  
+  
   OrcaSlicer as of 1.8: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_orcaslicer_v18_thumbnail.py
+
+E3S1PROFORKBYTT as of v023:
+
+  OrcaSlicer as of 1.8: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_printdata_orcaslicer_v18_thumbnail.py
 
 - under Printer Settings -> Basic information -> Advanced set the following:
 
@@ -132,7 +152,6 @@ Orca Slicer up to v1.7:
 Orca Slicer as of v1.8:
 
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/675bca07-27d2-4330-ba25-db65587d1c42)
-
 
 - under Others set the postprocessing script:
 
