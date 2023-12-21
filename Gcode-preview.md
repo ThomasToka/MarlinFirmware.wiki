@@ -114,9 +114,9 @@ Before:
 ```
 After:
 ```
-                save_file.write(self.add_screenshot(ssnapshot, 250, 250, 'jpg'))
+                save_file.write(self.add_screenshot(bsnapshot, 250, 250, 'jpg'))
                 save_file.write('\n')
-                save_file.write(self.add_screenshot(bsnapshot, 48, 48, 'jpg'))
+                save_file.write(self.add_screenshot(ssnapshot, 48, 48, 'jpg'))
 ```
 Picture out of a text editor:
 
