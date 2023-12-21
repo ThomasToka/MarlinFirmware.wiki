@@ -173,26 +173,31 @@ Example for copy and paste (change accordingly for your user and python3.exe fol
 - install python 3 over the Windows App Store
 
 - download the gcode manipulation script and put it in "C:\Users\YOURUSER\AppData\Roaming\SuperSlicer"
+
+E3S1PROFORKBYTT up to v022:
   
   the script is here: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_superslicer_thumbnail.py
 
+E3S1PROFORKBYTT as of v023:
+  
+  the script is here: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_printdata_superslicer_thumbnail.py
+
 - under Printer Settings -> General -> Firmware -> G-code flavor set the following:
 
-![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/56988ff5-0d3f-4957-9524-854d8be7ff1b)
+![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/545bed24-ea2a-4240-ba1e-27c1cce08c66)
 
 - under Printer Settings -> General -> Thumbnail set the following:
 
-![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/9356f8d1-865a-4bed-b101-045320b6c297)
-
+![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/dddea642-1ecc-4555-bc20-164ca924a75b)
 
 - under Print-Settings -> Output Options -> Post-processing script set the postprocessing script:
 
-![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/6be80ce2-caaf-4262-93fa-6e24c269498d)
+![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/07ac16ff-9a2c-4a48-8039-8715c0bb42bf)
 
 
 Example for copy and paste (change accordingly for your user and python3.exe folder):
 ```
-"C:\Users\YOURUSER\AppData\Local\Microsoft\WindowsApps\python3.exe" "C:\Users\YOURUSER\AppData\Roaming\SuperSlicer\E3S1PROFORKBYTT_superslicer_thumbnail.py"
+"C:\Users\YOURUSER\AppData\Local\Microsoft\WindowsApps\python3.exe" "C:\Users\YOURUSER\AppData\Roaming\SuperSlicer\E3S1PROFORKBYTT_printdata_superslicer_thumbnail.py"
 ```
 
 ### Appendix of the findings i made during the development:
