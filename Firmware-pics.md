@@ -72,7 +72,7 @@ Sorry for the bad quality.
 
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/d0588e3d-d333-4d7c-b24f-1a7050cc7eb5)
 
-![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/593d34dc-da4f-4d0f-b1d9-3cb760d30721)
+![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/e6b523cd-4821-4828-93e1-6f1887984340)
 
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/8affa542-9f88-41b6-a5a9-692030ce5edd)
 
