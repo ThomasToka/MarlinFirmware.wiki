@@ -30,21 +30,15 @@ Sorry for the bad quality.
 
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/0075a2fd-d707-4614-84bb-0374b6cd57f3)
 
-![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/4dc0ae5a-ef0b-4d57-934a-8bbc41790936)
+![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/700d19f3-ed10-4857-b869-08acd65d6b06)
 
-![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/5ad83f70-5b37-437b-beae-3dd7b8b0a758)
+![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/6d9162dd-d6ae-4ac7-86a9-799480887abb)
 
-![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/036bf94b-b819-41bc-89ac-fd7763ca1ecd)
+![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/b1de9d7d-60af-43ab-94ab-b84a7b75d262)
 
-![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/f4ea4a76-210f-41e4-a461-093da298b6a3)
+![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/a42529d3-f63d-46ab-a6d5-0b092dc78645)
 
-![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/60ba669a-ea9e-4458-a0da-88768ef0677a)
-
-![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/f67f5fdb-0ce4-4fe7-980a-779ed223e553)
-
-![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/6e04c3ba-ea5a-4689-8f12-d1f0ca6602eb)
-
-![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/072399ae-4392-4f15-afd6-96e612e90da5)
+![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/8b4842a5-4fec-4364-90ae-dfa557ba9466)
 
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/f9ec9c89-7296-49eb-9c85-f0b941797464)
 
