@@ -90,6 +90,24 @@ Example for copy and paste (change accordingly for your user and python3.exe fol
 
 **### Creality Slicer 4.8.x**
 
+E3S1PROFORKBYTT as of v023
+
+- add the new thumbnail script to your scripts folder under C:\Program Files\Creality Slicer 4.8.2\plugins\PostProcessingPlugin\scripts
+
+  the script is here: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_printdata_crealityslicer_thumbnail.py
+
+- select the script as postprocessing script in Creality Slicer:
+
+![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/8c885b49-8ae3-4288-94d0-d4b28ec51a8c)
+
+- change density if needed for your filament
+
+![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/7a8f5741-467a-4407-8f13-174ecdaa5519)
+
+There is no M73 script needed. Its already inbuild and can be activated on demand over the displays M73 button.
+
+E3S1PROFORKBYTT up to v022
+
 - open the generating script of the thumbnails under C:\Program Files\Creality Slicer 4.8.2\plugins\CrealityThumbnail\CrealityOutputDevice.py with your favorite editor with administrator rights.
 
 - change the order of generating thumbnails from 48 then 200 to 250 then 48 in line 145
