@@ -2,9 +2,9 @@ I made some pics of the firmware to have an impression what has been changed.
 
 Sorry for the bad quality.
 
-![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/4d22f9ad-930d-4497-b1bc-128be57039a7)
+![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/7fb352cc-e232-483f-bc64-743b32b278d6)
 
-![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/51fde128-9722-4b32-be30-265c34a96ea0)
+![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/94dcea2c-d996-49d7-bda4-694c1afc3100)
 
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/fa3400e9-ccfc-4e44-9654-4d0496db4ab2)
 
