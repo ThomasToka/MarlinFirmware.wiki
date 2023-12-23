@@ -244,7 +244,7 @@ we have this "myth" then also catched with concrete numbers and a definition of 
 
 ### Appendix 2: Debugging steps in case of failures.
 
-The scripts are als runnable directly with python3.exe to see the real error output.
+The scripts are also runnable directly with python3.exe to see the real error output.
 
 - generate a gcode setting like shown in those two pictures in your slicer without setting a postprocessing script.
 - export the gcode to the same folder where your printdata script is named test.gcode for simlicity
