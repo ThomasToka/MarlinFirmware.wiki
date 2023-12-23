@@ -281,7 +281,7 @@ Prusaslicer:
 
 ### Appendix 3: Gcode preview with Octoprint
 
-I have forked and adjusted the Prusa Slicer Thumbnail plugin to support all our fileformats with Octorprint:
+I have forked and adjusted the Prusa Slicer Thumbnail plugin to support all our fileformats with Octoprint:
 
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/80c724db-38b1-43be-99bc-1b051617dfd3)
 
