@@ -279,4 +279,17 @@ Prusaslicer:
 
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/81827aaa-6791-408d-b19a-ca22b7e1a2d7)
 
+### Appendix 3: Gcode preview with Octoprint
 
+I have forked and adjusted the Prusa Slicer Thumbnail plugin to support all our fileformats with Octorprint:
+
+![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/80c724db-38b1-43be-99bc-1b051617dfd3)
+
+The Plugin is located here:
+
+https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/OctoPrint-E3S1PROFORKBYTT_Thumbnails.zip
+
+- install the plugin
+- go to the plugin
+- scan your folder for thumbnails.
+- enjoy thumbnails in octoprint
