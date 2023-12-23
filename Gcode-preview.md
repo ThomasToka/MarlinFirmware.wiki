@@ -218,9 +218,9 @@ Example for copy and paste (change accordingly for your user and python3.exe fol
 "C:\Users\YOURUSER\AppData\Local\Microsoft\WindowsApps\python3.exe" "C:\Users\YOURUSER\AppData\Roaming\SuperSlicer\E3S1PROFORKBYTT_printdata_superslicer_thumbnail.py"
 ```
 
-### Appendix of the findings i made during the development:
+### Appendix 1: Findings i made during the development:
 
-1.) added 11. November 2023:
+added 11. November 2023:
 
 i shed some light on the address space of the gcode preview function.
 
@@ -242,7 +242,7 @@ fourth: i added a "load check" for the gcode preview image with a size of 24500 
 
 we have this "myth" then also catched with concrete numbers and a definition of what happens and why
 
-2.) Debugging steps in case of failures.
+### Appendix 2: Debugging steps in case of failures.
 
 The scripts are als runnable directly with python3.exe to so the real error output.
 
