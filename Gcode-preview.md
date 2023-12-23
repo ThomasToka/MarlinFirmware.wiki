@@ -220,7 +220,7 @@ Example for copy and paste (change accordingly for your user and python3.exe fol
 
 ### Appendix of the findings i made during the development:
 
-added 11. November 2023:
+1.) added 11. November 2023:
 
 i shed some light on the address space of the gcode preview function.
 
@@ -241,4 +241,42 @@ third: i will move the gcode display icon to address 0xA000 adding 4KB more spac
 fourth: i added a "load check" for the gcode preview image with a size of 24500 (we could 24575 bytes exactly. but a little headroom is always good) bytes. with address 0XB000 20479 bytes were possible.. bigger preview images will simply not be loaded and the default icon appears.
 
 we have this "myth" then also catched with concrete numbers and a definition of what happens and why
+
+2.) Debugging steps in case of failures.
+
+The scripts are als runnable directly with python3.exe to so the real error output.
+
+- generate a gcode setting like shown in those two pictures in your slicer without setting a postprocessing script.
+- export the gcode to the same folder where your printdata script is named test.gcode for simlicity
+so:
+C:\Users\YOURUSER\AppData\Roaming\PrusaSlicer\scripts
+and
+C:\Users\YOURUSER\AppData\Roaming\OrcaSlicer\user\default\process
+
+- open cmd with administrative rights and navigate to the folder
+cd C:\Users\YOURUSER\AppData\Roaming\PrusaSlicer\scripts
+or
+cd C:\Users\YOURUSER\AppData\Roaming\OrcaSlicer\user\default\process
+
+- execute the preview script with python pointing to the test.gcode
+```
+C:\Users\YOURUSER\AppData\Roaming\PrusaSlicer\scripts>python3.exe E3S1PROFORKBYTT_printdata_prusaslicer_v27_thumbnail.py test.gcode
+Added 240 M117 commands.
+
+or
+
+C:\Users\YOURUSER\AppData\Roaming\OrcaSlicer\user\default\process>python3.exe E3S1PROFORKBYTT_orcaslicer_v18_thumbnail.py test.gcode
+Added 241 M117 commands.
+```
+
+show me the result.
+
+Orcaslicer:
+
+![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/a7625570-397e-4f15-9e71-eb25bb936af4)
+
+Prusaslicer:
+
+![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/81827aaa-6791-408d-b19a-ca22b7e1a2d7)
+
 
