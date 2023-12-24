@@ -48,7 +48,7 @@ Prusa Slicer 2.6.x
 
 Prusa Slicer 2.7.x
 
-![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/ec10abee-f6b3-4816-b08d-a6d122b8aa9d)
+![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/954d5778-faa8-4051-b73a-13e30f17da6c)
 
 - under Print Settings -> Output settings set the following:
 
