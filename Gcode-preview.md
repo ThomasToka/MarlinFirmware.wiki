@@ -17,7 +17,7 @@ Update the screen once (do not forget the firmware.zlib in the root of your sd c
 
 This is how you make the gcode preview work in your slicer so it is persistant in your generated gcode files:
 
-**### Prusaslicer: Prusaslicer**
+### **Prusaslicer:**
 
 - "YOURUSER" is a placeholder for your real Windows User in the following. Change it to your user.
 
@@ -65,7 +65,7 @@ See below on how to set the image in Prusa.
 ![image](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/94e8e1bc-f988-4983-a154-3dbbd1a01695)
 
 
-**### Cura 5.x:**
+### **Cura 5.x:**
 
 - "YOURUSER" is a placeholder for your real Windows User in the following. Change it to your user.
 
@@ -88,7 +88,7 @@ Example for copy and paste (change accordingly for your user and python3.exe fol
 "C:\Users\YOURUSER\AppData\Local\Microsoft\WindowsApps\python3.exe" "C:\Users\YOURUSER\AppData\Roaming\cura\5.5\scripts\E3S1PROFORKBYTT_printdata_cura_v5_thumbnail.py"
 ```
 
-**### Creality Slicer 4.8.x**
+### **Creality Slicer 4.8.x**
 
 E3S1PROFORKBYTT as of v023
 
@@ -184,7 +184,7 @@ Example for copy and paste (change accordingly for your user and python3.exe fol
 "C:\Users\YOURUSER\AppData\Local\Microsoft\WindowsApps\python3.exe" "C:\Users\YOURUSER\AppData\Roaming\OrcaSlicer\user\default\process\E3S1PROFORKBYTT_printdata_orcaslicer_v18_thumbnail.py"
 ```
 
-**### Super Slicer:**
+###**Super Slicer:**
 
 - "YOURUSER" is a placeholder for your real Windows User in the following. Change it to your user.
 
