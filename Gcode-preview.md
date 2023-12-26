@@ -140,7 +140,7 @@ Picture out of a text editor:
 
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/b625cc3a-3e3f-45d7-85d5-eb94fd25ca78)
 
-**### Orca Slicer:**
+### **Orca Slicer:**
 
 - "YOURUSER" is a placeholder for your real Windows User in the following. Change it to your user.
 
@@ -184,7 +184,7 @@ Example for copy and paste (change accordingly for your user and python3.exe fol
 "C:\Users\YOURUSER\AppData\Local\Microsoft\WindowsApps\python3.exe" "C:\Users\YOURUSER\AppData\Roaming\OrcaSlicer\user\default\process\E3S1PROFORKBYTT_printdata_orcaslicer_v18_thumbnail.py"
 ```
 
-###**Super Slicer:**
+### **Super Slicer:**
 
 - "YOURUSER" is a placeholder for your real Windows User in the following. Change it to your user.
 
