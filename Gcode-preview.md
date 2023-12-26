@@ -17,7 +17,7 @@ Update the screen once (do not forget the firmware.zlib in the root of your sd c
 
 This is how you make the gcode preview work in your slicer so it is persistant in your generated gcode files:
 
-**### Prusaslicer:**
+**### Prusaslicer: Prusaslicer**
 
 - "YOURUSER" is a placeholder for your real Windows User in the following. Change it to your user.
 
