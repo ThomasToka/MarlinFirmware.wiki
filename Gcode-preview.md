@@ -2,18 +2,7 @@
 
 **As of v023 E3S1PROFORKBYTT print data is shown on the mainsite if the new preview script is used.**
 
-**Gcode preview is only possible if you print from SD. It does not work "by design" if you print from a serial sender like Octoprint.**
-
-The dacai displays need once a update with crealities "private" folder of the 2.0.8.28 firmware. Including the **firmware.zlib** file in the root directory of the screen micro sd card. Instructions are:
-
-With this release it is mandatory for dacai users to update once to the creality release 28 cause the delivered firmware.zlib file needs to be installed in order to support gcode preview. With this also the sound toggle will be activated. So a fair deal to do it once.
-
-I have uploaded the file here: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/Ender-3S1_Pro_HWv24S1_301_SWV2.0.8.28F4_F401_FDM_LASER.zip
-
-Update the screen once (do not forget the firmware.zlib in the root of your sd card, it is important), then proceed with my firmware.
-
-
-
+**Gcode preview is only possible if you print from SD up to v023. As of v024 its can be shown with the OctoPrint-E3S1PROFORKBYTT_Thumbnails plugin which will be released with it.**
 
 This is how you make the gcode preview work in your slicer so it is persistant in your generated gcode files:
 
@@ -293,3 +282,14 @@ https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/OctoPrint-E3
 - go to the plugin
 - scan your folder for thumbnails.
 - enjoy thumbnails in octoprint
+
+
+### Appendix 4: Dacai displays
+
+The dacai displays need once a update with crealities "private" folder of the 2.0.8.28 firmware. Including the **firmware.zlib** file in the root directory of the screen micro sd card. Instructions are:
+
+With this release it is mandatory for dacai users to update once to the creality release 28 cause the delivered firmware.zlib file needs to be installed in order to support gcode preview. With this also the sound toggle will be activated. So a fair deal to do it once.
+
+I have uploaded the file here: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/Ender-3S1_Pro_HWv24S1_301_SWV2.0.8.28F4_F401_FDM_LASER.zip
+
+Update the screen once (do not forget the firmware.zlib in the root of your sd card, it is important), then proceed with my firmware.
