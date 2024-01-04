@@ -1,6 +1,6 @@
 **As of v008 E3S1PROFORKBYTT supports gcode preview with 250 x 250 px.**
 
-**As of v023 E3S1PROFORKBYTT print data is shown on the mainsite if the new preview script is used.**
+**As of v023 E3S1PROFORKBYTT print data is shown on the mainsite if a new preview printdata script is used.**
 
 **Gcode preview is only possible if you print from SD up to v023. As of v024 its can be shown with the OctoPrint-E3S1PROFORKBYTT_Thumbnails plugin which will be released with it.**
 
