@@ -162,15 +162,27 @@ Orca Slicer as of v1.8:
 
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/675bca07-27d2-4330-ba25-db65587d1c42)
 
+Orca Slicer as of v1.9:
+
+![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/5b60689c-0cb7-4489-bd2f-fb1ac77c8763)
+
+Additionally you need to add a ;AFTER_LAYER_CHANGE entry to the Machine G-Code:
+
+```
+;AFTER_LAYER_CHANGE
+;[layer_z]
+```
+
+![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/1dd570b7-ff16-4576-bb10-f9eae16c83a0)
+
+
 - under Others set the postprocessing script:
 
-![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/ef06d12f-1f23-4fa0-a6ae-3b054da56fe3)
-
-
+![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/8c23e124-f40c-4f75-8f0d-3e382b941c31)
 
 Example for copy and paste (change accordingly for your user and python3.exe folder):
 ```
-"C:\Users\YOURUSER\AppData\Local\Microsoft\WindowsApps\python3.exe" "C:\Users\YOURUSER\AppData\Roaming\OrcaSlicer\user\default\process\E3S1PROFORKBYTT_printdata_orcaslicer_v18_thumbnail.py"
+"C:\Users\YOURUSER\AppData\Local\Microsoft\WindowsApps\python3.exe" "C:\Users\YOURUSER\AppData\Roaming\OrcaSlicer\user\default\process\E3S1PROFORKBYTT_printdata_orcaslicer_v19_thumbnail.py"
 ```
 
 ### **Super Slicer:**
