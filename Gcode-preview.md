@@ -172,9 +172,7 @@ Additionally you need to add a ;AFTER_LAYER_CHANGE entry to the Machine G-Code:
 ;AFTER_LAYER_CHANGE
 ;[layer_z]
 ```
-
-![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/1dd570b7-ff16-4576-bb10-f9eae16c83a0)
-
+![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/2e0ea579-fb03-421f-991d-ade2969ad5e3)
 
 - under Others set the postprocessing script:
 
