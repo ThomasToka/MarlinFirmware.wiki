@@ -303,3 +303,12 @@ With this release it is mandatory for dacai users to update once to the creality
 I have uploaded the file here: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/Ender-3S1_Pro_HWv24S1_301_SWV2.0.8.28F4_F401_FDM_LASER.zip
 
 Update the screen once (do not forget the firmware.zlib in the root of your sd card, it is important), then proceed with my firmware.
+
+
+### Appendix 5: Mac os
+
+Postprocessing for ocrca and prusa slicer is entered like this:
+
+```
+python3 ~/Desktop/E3S1PROFORKBYTT_printdata_orcaslicer_v19_thumbnail.py
+```
