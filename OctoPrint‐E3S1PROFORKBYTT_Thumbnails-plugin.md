@@ -39,15 +39,13 @@ After this thumbnail should appear in OctoPrint and on the printer display:
 
 ### Appendix 1: Printing from Slicer
 
-It is only possible that the thumbnail is transferred if you dont start the print from your slicer. You can transfer it to the printer over the slicer but need to load and start the print manually. 
+It is only possible that the thumbnail is transferred if you dont start the print from your slicer directly. You can transfer it to the printer over the slicer but need to load and start the print manually. 
 
-- if you slicer transfers it only it is ok. 
-- then you select it and press print.
+1.) if you slicer transfers it only it is ok. then you select it and press print.
 
-- if you slicer transfers it and selects it is ok. 
-- then you press print.
+2.) if you slicer transfers it and selects it is ok. then you press print.
 
-- if you slicer transfers it and selects it and starts the print it is not ok and won´t work. 
+3.) if you slicer transfers it and selects it and starts the print it is not ok and won´t work. 
 
 ### Appendix 2: Temporary files that are created during thumbnail upload
 
