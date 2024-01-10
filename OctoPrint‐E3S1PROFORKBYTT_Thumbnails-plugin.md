@@ -3,7 +3,7 @@ As of v024 MARLIN-E3S1PROFORKBYTT with its OctoPrint-E3S1PROFORKBYTT_Thumbnails 
 To accomplish this you need the following:
 - OctoPrint 
 - OctoPrint-E3S1PROFORKBYTT_Thumbnails plugin
-- with one of the printdata postprocessing script sliced gcode
+- with one of the printdata postprocessing scripts sliced gcode
 - printer connected to OctoPrint
 - sd card in the printer for temporary file storage of the thumbnail.
 
