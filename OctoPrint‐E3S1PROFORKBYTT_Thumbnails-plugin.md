@@ -11,7 +11,7 @@ To accomplish this you need the following:
 
 1) Install OctoPrint and disable all M73 sending Plugins like (Print time genius, Display progress on display)
 2) Download the OctoPrint Plugin here: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/OctoPrint-E3S1PROFORKBYTT_Thumbnails.zip
-3) Install the Plugin over the OctoPrint "Get more" function throug "Upload"
+3) Install the Plugin over the OctoPrint "Get more" function through "Upload"
 
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/dff6ea1f-fc6c-456c-be7d-985283ce4af5)
 
