@@ -50,9 +50,8 @@ It is only possible that the thumbnail is transferred if you dont start the prin
 ### Appendix 2: Temporary files that are created during thumbnail upload
 
 Two files are created on the sdcard and directly delete after the thumbnail transfer to the display.
-So dont have files on the card that are called "OCTODGUS.GCO" or "TEMP.GCO". Both will be overwritten and deleted.
-
-- OCTODGUS.GCO 
+So dont have files on the card that are called "OCTODGUS.GCO" or "TEMP.GCO". 
+Both will be overwritten and deleted.
 
 
 
