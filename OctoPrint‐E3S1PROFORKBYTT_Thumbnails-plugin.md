@@ -45,7 +45,7 @@ It is only possible that the thumbnail is transferred if you dont start the prin
 
 2.) if you slicer transfers it and selects it is ok. then you press print.
 
-3.) if you slicer transfers it and selects it and starts the print it is not ok and won´t work. 
+3.) if you slicer transfers it, selects it and starts the print it is not ok and won´t work. 
 
 ### Appendix 2: Temporary files that are created during thumbnail upload
 
