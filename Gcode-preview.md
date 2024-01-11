@@ -307,7 +307,7 @@ Update the screen once (do not forget the firmware.zlib in the root of your sd c
 
 ### Appendix 5: Mac os
 
-Postprocessing for ocrca and prusa slicer is entered like this:
+Postprocessing for orca and prusa slicer is entered like this:
 
 ```
 python3 ~/Desktop/E3S1PROFORKBYTT_printdata_orcaslicer_v19_thumbnail.py
