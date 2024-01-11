@@ -174,15 +174,20 @@ Additionally you need to add a ;AFTER_LAYER_CHANGE entry to the Machine G-Code:
 ```
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/2e0ea579-fb03-421f-991d-ade2969ad5e3)
 
-- under Others set the postprocessing script:
+- under Preview -> Others set the postprocessing script:
 
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/8c23e124-f40c-4f75-8f0d-3e382b941c31)
 
 Example for copy and paste (change accordingly for your user and python3.exe folder):
+
+Windows:
 ```
 "C:\Users\YOURUSER\AppData\Local\Microsoft\WindowsApps\python3.exe" "C:\Users\YOURUSER\AppData\Roaming\OrcaSlicer\user\default\process\E3S1PROFORKBYTT_printdata_orcaslicer_v19_thumbnail.py"
 ```
-
+Mac (the tilde is important!):
+```
+python3 ~/Desktop/E3S1PROFORKBYTT_printdata_orcaslicer_v19_thumbnail.py
+```
 ### **Super Slicer:**
 
 - "YOURUSER" is a placeholder for your real Windows User in the following. Change it to your user.
