@@ -10,10 +10,10 @@ This is how you make the gcode preview work in your slicer so it is persistant i
 
 - "YOURUSER" is a placeholder for your real Windows User in the following. Change it to your user.
 
-- install python 3 over the Windows App Store
+- install python 3 over the Windows App Store or in case of an other OS with your favorite method
 
 for Prusa Slicer 2.7:
-- install Pillow in your administrative cmd "pip install Pillow"
+- install Pillow in your administrative cmd or shell with "pip install Pillow"
 
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/3d63ebc4-aba7-4d10-b93a-9f002db735fc)
 
@@ -44,10 +44,14 @@ Prusa Slicer 2.7.x
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/ec382517-9752-4c5b-8d11-0cd87030df3c)
 
 Example for copy and paste (change accordingly for your user and python3.exe folder):
+Windows:
 ```
 "C:\Users\YOURUSER\AppData\Local\Microsoft\WindowsApps\python3.exe" "C:\Users\YOURUSER\AppData\Roaming\PrusaSlicer\scripts\E3S1PROFORKBYTT_printdata_prusaslicer_v27_thumbnail.py"
 ```
-
+Mac (the tilde is important!):
+```
+python3 ~/Desktop/E3S1PROFORKBYTT_printdata_orcaslicer_v19_thumbnail.py
+```
 Sometimes Prusa makes the image for the thumbnail too big, file byte size. To help with this you can use a 1x1 pixel image to remove the background bed, which decreases the size of the generated thumbnail by a substantial amount. You can get this 1x1 pixel image here: https://github.com/ThomasToka/MarlinFirmware/blob/553a54ae4e9c2e1b01a47d55a67426968901d2f7/bed.png
 See below on how to set the image in Prusa.
 
@@ -133,9 +137,9 @@ Picture out of a text editor:
 
 - "YOURUSER" is a placeholder for your real Windows User in the following. Change it to your user.
 
-- install python 3 over the Windows App Store
+- install python 3 over the Windows App Store or like in case of an other OS with your favorite method
 
-- install Pillow in your administrative cmd "pip install Pillow"
+- install Pillow in your administrative cmd or shell with "pip install Pillow"
 
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/3d63ebc4-aba7-4d10-b93a-9f002db735fc)
 
