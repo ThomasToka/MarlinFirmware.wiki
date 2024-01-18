@@ -43,7 +43,7 @@ Prusa Slicer 2.7.x
 
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/ec382517-9752-4c5b-8d11-0cd87030df3c)
 
- - additionally you need to add (or check if its present) a ;AFTER_LAYER_CHANGE entry to the Machine G-Code:
+ - additionally you need to add (or check if its present) a ;AFTER_LAYER_CHANGE entry to the Printer Settings -> Custom G-Code:
 
 ```
 ;AFTER_LAYER_CHANGE
