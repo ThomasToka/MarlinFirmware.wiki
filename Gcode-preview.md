@@ -267,6 +267,24 @@ we have this "myth" then also catched with concrete numbers and a definition of 
 
 ### Appendix 2: Debugging steps in case of failures.
 
+Please first check if you pip is up to date and Pillow is installed for your python3.exe.
+
+This is a example for the windows store version. You should do this with your used python3.exe. YOURUSER is a placeholder for your Windows User.
+
+```
+C:\Users\YOURUSER\AppData\Local\Microsoft\WindowsApps\python3.exe -m pip install --upgrade pip
+C:\Users\YOURUSER\AppData\Local\Microsoft\WindowsApps\python3.exe -m pip install Pillow
+C:\Users\YOURUSER\AppData\Local\Microsoft\WindowsApps\python3.exe -m pip install --upgrade Pillow
+```
+
+Under MacOS you can use this also but directly on the bin like:
+
+```
+python3 -m pip install --upgrade pip
+python3 -m pip install Pillow
+python3 -m pip install --upgrade Pillow
+```
+
 The scripts are also runnable directly with python3.exe to see the real error output.
 
 - generate a gcode setting like shown in those two pictures in your slicer without setting a postprocessing script.
