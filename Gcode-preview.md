@@ -267,7 +267,7 @@ we have this "myth" then also catched with concrete numbers and a definition of 
 
 ### Appendix 2: Debugging steps in case of failures.
 
-Please first check if you pip is up to date and Pillow is installed for your python3.exe.
+Please first check if your pip is up to date and Pillow is installed for your python3.exe.
 
 This is a example for the windows store version. You should do this with your used python3.exe. YOURUSER is a placeholder for your Windows User.
 
