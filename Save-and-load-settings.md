@@ -37,7 +37,7 @@ M206 <-- home offsets           | ADV.SET. -> Offsets -> Home offsets
 M301 <-- pid hotend             | ADV.SET. -> Temp.Pid -> Temp.Pid
 M304 <-- pid hotbed             | ADV.SET. -> Temp.Pid -> Temp.Pid
 M593 X <-- input shaping x-axis | ADV.SET. -> Movement -> Max. Acc
-M593 Y <-- input shaping x-axis | ADV.SET. -> Movement -> Max. Acc
+M593 Y <-- input shaping y-axis | ADV.SET. -> Movement -> Max. Acc
 M851 <-- probe offsets          | ADV.SET. -> Offsets -> Probe offsets
 M900 <-- linear advance k value | ADV.SET. -> Movement
 ```
