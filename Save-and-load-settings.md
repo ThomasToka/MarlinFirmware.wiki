@@ -1,4 +1,4 @@
-As of v025 MARLIN-E3S1PROFORK-BYTT is capable of saving and loading settings from a file located on the sd card.
+As of v025 MARLIN-E3S1PROFORK-BYTT is capable of saving and loading settings from a file (SETTINGS.GCO) located on the sd card.
 
 With this you can load your old settings from this file after a upgrade on the "Restore All Set." site (Settings -> ADV.Set -> Restore All Set.). 
 The save is done on the same site.
