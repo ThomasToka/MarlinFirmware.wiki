@@ -1,6 +1,6 @@
 As of v025 MARLIN-E3S1PROFORK-BYTT is capable of saving and loading settings from a file located on the sd card.
 
-With this you can load your old settings from this file after a upgrade.
+With this you can load your old settings from this file after a upgrade on the "Restore All Set." site (Settings -> ADV.Set -> Restore All Set.).
 
 Please load the settings always twice. As one load does not populate them to the display correctly.
 
