@@ -9,7 +9,7 @@ Save works on the first press without problems.
 
 For now the meshsize/margins/probecount can not be saved or loaded. This will maybe part of one of the next updates.
 
-The file covers the following variables:
+The SETTINGS.GCO covers the following variables:
 
 ```
 M92 X79.5 Y79.5 Z400.0 E424.9
