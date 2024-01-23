@@ -6,6 +6,8 @@ Please load the settings always twice. As one load does not populate them to the
 
 Save works on the first press without problems.
 
+For now the meshsize/margins/probecount can not be saved or loaded. This will maybe part of one of the next updates.
+
 The file covers the following variables:
 
 ```
