@@ -36,6 +36,7 @@ Press the up arrow on 0.05 until you can see space between the bed and nozzle. S
 ![IMG_20240128_133956552](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/529cfd3d-5a8d-4291-a44e-1f64fed4c8f0)
 ![IMG_20240128_133958432](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/5f669831-7937-4f47-a943-fed8063a3abf)
 ![IMG_20240128_134115310](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/75a52880-4e9b-4c98-ad64-63ea9cf60005)
+![IMG_20240128_193831309](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/ac075737-0f22-45b4-8cdc-585f2b30396e)
 
 11. Run the autorun on the CR touch a few times and watch the numbers. They should stay close to each other and not jump around by large margins. They will change every single time you run the autorun, but as long as they stay close you should be good to go.
 
@@ -48,6 +49,7 @@ Press the up arrow on 0.05 until you can see space between the bed and nozzle. S
 15. Home Z (ready > home button between up and down)
 
 16. Go into auto level and run it
+![IMG_20240128_194210127](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/b91434c6-bbad-4ed3-8a7b-a2ca1d0e3976)
 
 17. Go and print what you are printing. Use "M420 S1 Z10" after "G28" in your gcode to use the saved mesh taken in step 16, or use "G29" after "G28" in your gcode to take a new mesh every time you print. I suggest printing 3D Benchy (https://www.thingiverse.com/thing:763622) (at least the first 4 layers) and checking the words on the bottom to verify your z offset. Below is a example of the z offset being perfect. You may see the lines in the first layer. You should be able to catch your finger nail in the lettering. If you are unable to catch your finger nail in the lettering and/or the lettering looks thinner than the given image, then the nozzle is too close to the bed. Adjust the z offset by raising it by 0.05 and print again. If the lines in the very first layer have space between them, then the nozzle is too far from the bed. Adjust the z offset by lowering it by 0.05 and print again. You can use 0.01 to fine tune the z offset to your liking.
 ![IMG_20230929_175854293](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/6e6e7991-4b34-43d6-9bf1-2ee86125d97d)
