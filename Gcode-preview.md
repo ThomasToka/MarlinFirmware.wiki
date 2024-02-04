@@ -12,30 +12,15 @@ This is how you make the gcode preview work in your slicer so it is persistant i
 
 - install python 3 over the Windows App Store or in case of an other OS with your favorite method
 
-for Prusa Slicer 2.7:
 - install Pillow in your administrative cmd or shell with "pip install Pillow"
 
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/3d63ebc4-aba7-4d10-b93a-9f002db735fc)
 
 - download the gcode manipulation script and put it in "C:\Users\YOURUSER\AppData\Roaming\PrusaSlicer\scripts"
   
-E3S1PROFORKBYTT up to v022:
-
-  the script for version 2.6.x is here: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_prusa_thumbnail.py
-
-  the script for version 2.7.x is here: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_prusa_v27_thumbnail.py
-
-E3S1PROFORKBYTT as of v023:
-
-  the script for version 2.7.x is here: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_printdata_prusaslicer_v27_thumbnail.py
+- the script is here: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_printdata_prusaslicer_v27_thumbnail.py
 
 - in Printer Settings -> General set the following:
-
-Prusa Slicer 2.6.x
-
-![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/b83195c5-6859-41d7-a15a-b6ac2640d71c)
-
-Prusa Slicer 2.7.x
 
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/954d5778-faa8-4051-b73a-13e30f17da6c)
 
@@ -52,7 +37,6 @@ Prusa Slicer 2.7.x
 
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/d5251925-a72f-4e33-a816-130928d1eb07)
 
-
 Example for copy and paste (change accordingly for your user and python3.exe folder):
 
 Windows:
@@ -62,7 +46,7 @@ Windows:
 
 Mac (the tilde is important!):
 ```
-python3 ~/Desktop/E3S1PROFORKBYTT_printdata_orcaslicer_v19_thumbnail.py
+python3 ~/Desktop/E3S1PROFORKBYTT_printdata_prusaslicer_v27_thumbnail.py
 ```
 
 Sometimes Prusa makes the image for the thumbnail too big, file byte size. To help with this you can use a 1x1 pixel image to remove the background bed, which decreases the size of the generated thumbnail by a substantial amount. You can get this 1x1 pixel image here: https://github.com/ThomasToka/MarlinFirmware/blob/553a54ae4e9c2e1b01a47d55a67426968901d2f7/bed.png
@@ -77,17 +61,11 @@ See below on how to set the image in Prusa.
 
 - add the new thumbnail script to your scripts folder under C:\Users\YOURUSER\AppData\Roaming\cura\5.4\scripts.
 
-E3S1PROFORKBYTT up to v022:
-
-  the script is here: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_Thumbnail.py
-
-E3S1PROFORKBYTT as of v023:
-
-  the script is here: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_printdata_cura_v5_thumbnail.py
+- the script is here: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_printdata_cura_v5_thumbnail.py
 
 - add the new thumbnail generating script to your postprocessing of your gcode file:
 
-![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/e4834c3c-342e-400c-a660-e93c1ce1f15f)
+![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/8667bc0d-ec3d-4a9d-9230-39a0ef1b0973)
 
 Example for copy and paste (change accordingly for your user and python3.exe folder):
 ```
@@ -95,8 +73,6 @@ Example for copy and paste (change accordingly for your user and python3.exe fol
 ```
 
 ### **Creality Slicer 4.8.x**
-
-E3S1PROFORKBYTT as of v023
 
 - add the new thumbnail script to your scripts folder under C:\Program Files\Creality Slicer 4.8.2\plugins\PostProcessingPlugin\scripts
 
@@ -112,40 +88,6 @@ E3S1PROFORKBYTT as of v023
 
 There is no M73 script needed. Its already inbuild and can be activated on demand over the displays M73 button.
 
-E3S1PROFORKBYTT up to v022
-
-- open the generating script of the thumbnails under C:\Program Files\Creality Slicer 4.8.2\plugins\CrealityThumbnail\CrealityOutputDevice.py with your favorite editor with administrator rights.
-
-- change the order of generating thumbnails from 48 then 200 to 250 then 48 in line 145
-
-Before:
-```
-                    ssnapshot = Snapshot.snapshot(48, 48)
-                    bsnapshot = Snapshot.snapshot(200, 200)
-```
-After
-```
-                    bsnapshot = Snapshot.snapshot(250, 250)
-                    ssnapshot = Snapshot.snapshot(48, 48)
-```
-- the same in line 149
-
-Before:
-```
-                save_file.write(self.add_screenshot(ssnapshot, 48, 48, 'jpg'))
-                save_file.write('\n')
-                save_file.write(self.add_screenshot(bsnapshot, 200, 200, 'jpg'))
-```
-After:
-```
-                save_file.write(self.add_screenshot(bsnapshot, 250, 250, 'jpg'))
-                save_file.write('\n')
-                save_file.write(self.add_screenshot(ssnapshot, 48, 48, 'jpg'))
-```
-Picture out of a text editor:
-
-![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/b625cc3a-3e3f-45d7-85d5-eb94fd25ca78)
-
 ### **Orca Slicer:**
 
 - "YOURUSER" is a placeholder for your real Windows User in the following. Change it to your user.
@@ -159,27 +101,13 @@ Picture out of a text editor:
 
 - download the gcode manipulation script and put it in "C:\Users\YOURUSER\AppData\Roaming\OrcaSlicer\user\default\process"
 
-E3S1PROFORKBYTT up to v022:
-  
-  OrcaSlicer up to 1.7: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_orcaslicer_thumbnail.py  
-  
-  OrcaSlicer as of 1.8: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_orcaslicer_v18_thumbnail.py
-
-E3S1PROFORKBYTT as of v023:
-
-  OrcaSlicer as of 1.8: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_printdata_orcaslicer_v18_thumbnail.py
-
 - under Printer Settings -> Basic information -> Advanced set the following:
 
-Orca Slicer up to v1.7:
-
-![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/85f97a68-1c8e-4c92-9e40-ae031e6128c2)
-
-Orca Slicer as of v1.8:
+Orca Slicer v1.8:
 
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/675bca07-27d2-4330-ba25-db65587d1c42)
 
-Orca Slicer as of v1.9:
+Orca Slicer v1.9:
 
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/5b60689c-0cb7-4489-bd2f-fb1ac77c8763)
 
@@ -206,6 +134,9 @@ Mac (the tilde is important!):
 ```
 python3 ~/Desktop/E3S1PROFORKBYTT_printdata_orcaslicer_v19_thumbnail.py
 ```
+- the script for OrcaSlicer 1.8: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_printdata_orcaslicer_v18_thumbnail.py
+
+- the script for OrcaSlicer 1.9: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_printdata_orcaslicer_v19_thumbnail.py
 
 ### **Super Slicer:**
 
@@ -214,14 +145,8 @@ python3 ~/Desktop/E3S1PROFORKBYTT_printdata_orcaslicer_v19_thumbnail.py
 - install python 3 over the Windows App Store
 
 - download the gcode manipulation script and put it in "C:\Users\YOURUSER\AppData\Roaming\SuperSlicer"
-
-E3S1PROFORKBYTT up to v022:
-  
-  the script is here: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_superslicer_thumbnail.py
-
-E3S1PROFORKBYTT as of v023:
-  
-  the script is here: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_printdata_superslicer_thumbnail.py
+ 
+- the script is here: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_printdata_superslicer_thumbnail.py
 
 - under Printer Settings -> General -> Firmware -> G-code flavor set the following:
 
