@@ -1,3 +1,16 @@
+# Mainpage
+
+![292512189-7fb352cc-e232-483f-bc64-743b32b278d6](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/07694375-88f7-4a9b-be8b-4988bd069463)
+
+## Mainpage top
+
+### hotend and bed temperature
+- set hotend and bed temperature (always available)
+### "feedrate" aka printspeed
+- set the print speed linear in percent (editable during print over the adjust menu)
+### z-offset
+- set the z-offset aka babystepping (editable during print over the adjust menu)
+
 ## Mainpage left
 
 ### Preheat CUST
@@ -23,3 +36,20 @@
 - enable or disable power loss recovery. (always available)
 ### filament runout sensor toggle
 - enable or disable filament runout sensor. (always available)
+
+## Mainpage "printdata" 
+
+### clock (only available during printing)
+- time resumed since printstart.
+### hourglass (only available during printing)
+- estimated remaining time.
+### filament 0/0 m 0/0 g (only available during printing)
+- 0/0 m -> sliced filament amount needed in m (meters). the left is the "filament needed to resume the print" in m. the right is in total needed.
+- 0/0 g -> sliced filament amount needed in g (grams). the left is the "filament needed to resume the print" in g. the right is in total needed.
+### layers (only available during printing)
+- layers done and layers total
+### Z with two up arrows. (only available during printing)
+- actual z-height 
+### two bars with up/down arrow (only available during printing)
+- sliced layer height 
+
