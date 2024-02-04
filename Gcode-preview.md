@@ -59,7 +59,7 @@ See below on how to set the image in Prusa.
 
 - "YOURUSER" is a placeholder for your real Windows User in the following. Change it to your user.
 
-- add the new thumbnail script to your scripts folder under C:\Users\YOURUSER\AppData\Roaming\cura\5.4\scripts.
+- add the new thumbnail script to your scripts folder under C:\Users\YOURUSER\AppData\Roaming\cura\5.6\scripts.
 
 - the script is here: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_printdata_cura_v5_thumbnail.py
 
@@ -69,7 +69,7 @@ See below on how to set the image in Prusa.
 
 Example for copy and paste (change accordingly for your user and python3.exe folder):
 ```
-"C:\Users\YOURUSER\AppData\Local\Microsoft\WindowsApps\python3.exe" "C:\Users\YOURUSER\AppData\Roaming\cura\5.5\scripts\E3S1PROFORKBYTT_printdata_cura_v5_thumbnail.py"
+"C:\Users\YOURUSER\AppData\Local\Microsoft\WindowsApps\python3.exe" "C:\Users\YOURUSER\AppData\Roaming\cura\5.6\scripts\E3S1PROFORKBYTT_printdata_cura_v5_thumbnail.py"
 ```
 
 ### **Creality Slicer 4.8.x**
