@@ -272,7 +272,7 @@ I have uploaded the file here: https://github.com/ThomasToka/MarlinFirmware/blob
 Update the screen once (do not forget the firmware.zlib in the root of your sd card, it is important), then proceed with my firmware.
 
 
-### Appendix 5: Mac os
+### Appendix 5: macOS
 
 Postprocessing for orca and prusa slicer is entered like this:
 
