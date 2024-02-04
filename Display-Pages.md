@@ -48,7 +48,7 @@
 - 0/0 g -> sliced filament amount needed in g (grams). the left is the "filament needed to resume the print" in g. the right is in total needed. (only available during printing)
 ### layers
 - layers done and layers total (only available during printing)
-### Z with two up arrows.
+### Z with two up arrows
 - actual z-height. (only available during printing)
 ### two bars with up/down arrow
 - sliced layer height. (only available during printing)
