@@ -120,3 +120,6 @@ Solutions:
 - create a sd card on a windows pc
 - configure your macOS to not create meatadata on this sd card
 
+2) only screen firmware has been updated:
+
+(Screen to follow)
