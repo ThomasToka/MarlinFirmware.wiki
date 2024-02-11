@@ -104,3 +104,19 @@ To confirm the successful installation, visit the printer's About page. You will
 
 
 If you are having problems, double-check the firmware you have downloaded and ensure it is correct.
+
+## Appendix 1: Bad flashes
+
+In some situations a flash does not work as expected.
+
+Here are some examples of known bad flashes and what is wrong:
+
+1) macOS metadata files on the sd card and/or cfg file corruption:
+
+![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/877316fc-3544-4d31-87f2-87de99f4a613)
+
+Solutions:
+
+- create a sd card on a windows pc
+- configure your macOS to not create meatadata on this sd card
+
