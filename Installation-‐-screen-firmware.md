@@ -17,6 +17,7 @@ It is advisable to use an SD card that has a total capacity of less than 64GB. I
 If the capacity of the card is larger than 8GB, create a partition on your SD card. 2GB partitions work well.
 
 The display only supports a msdos partition table. In case of a gpt partition table you will need to change it to msdos.
+
 The card should be formatted as FAT32 with a 4096 unit size.
 
 ## Preparing the card(s)
