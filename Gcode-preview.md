@@ -67,7 +67,7 @@ See below on how to set the image in Prusa.
 
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/8667bc0d-ec3d-4a9d-9230-39a0ef1b0973)
 
-Example for copy and paste (change accordingly for your user and python3.exe folder):
+Example for copy and paste (change accordingly for your user and folder):
 ```
 "C:\Users\YOURUSER\AppData\Roaming\cura\5.7\scripts\E3S1PROFORKBYTT_printdata_cura_v5_thumbnail.py"
 ```
