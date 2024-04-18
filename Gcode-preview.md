@@ -123,7 +123,7 @@ Additionally you need to add a ;AFTER_LAYER_CHANGE entry to the Machine G-Code:
 
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/8c23e124-f40c-4f75-8f0d-3e382b941c31)
 
-Example for copy and paste (change accordingly for your user and python3.exe folder):
+Example for copy and paste (change accordingly for your user, python3.exe folder and OrcaSlicer version):
 
 Windows:
 ```
