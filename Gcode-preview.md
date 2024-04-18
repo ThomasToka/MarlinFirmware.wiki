@@ -138,6 +138,8 @@ python3 ~/Desktop/E3S1PROFORKBYTT_printdata_orcaslicer_v19_thumbnail.py
 
 - the script for OrcaSlicer 1.9: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_printdata_orcaslicer_v19_thumbnail.py
 
+- the script for OrcaSlicer 2.0: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_printdata_orcaslicer_v20_thumbnail.py
+
 ### **Super Slicer:**
 
 - "YOURUSER" is a placeholder for your real Windows User in the following. Change it to your user.
