@@ -1,4 +1,4 @@
-Linear Advance is activated in the firmware with a K value of 0.03.
+Linear Advance is activated in the firmware with a K value of 0.035.
 
 The range is very small so you need to configure the pattern with 0.01 offset.
 
