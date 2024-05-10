@@ -48,6 +48,6 @@ M851 <-- probe offsets          | ADV.SET. -> Offsets -> Probe offsets
 M900 <-- linear advance k value | ADV.SET. -> Movement
 M19 S7 X <-- Marginx            | Leveling
 M19 S7 Y <-- Marginy            | Leveling
-M19 S7 S <-- Mesh size          | Leveling
+M19 S7 F <-- Mesh size          | Leveling
 M19 S7 P <-- Probes count       | Leveling
 ```
