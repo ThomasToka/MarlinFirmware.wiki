@@ -32,7 +32,7 @@ M19 S7 X0 Y0 F3 P5
 ```
 Please use the decimal values as they are. If no decimals then also no decimals. If .00 is shown please also like this. Hotbed Pid "D" value can only save 1 decimal. So D476.86 what you maybe see with M503 will become D476.9. This is a display limitation of the "dgus" display.
 
-M19 please always as last after the everything else. This ensures a correct autorecalculation of the margins.
+M19 please always as last after everything else. This ensures a correct autorecalculation of the margins.
 
 You can pull the values either with a terminal (M503) or over the touch display.
 The corresponding sites if available on the touch where you find your actual values are after the "|" if available.
