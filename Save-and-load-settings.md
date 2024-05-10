@@ -46,8 +46,8 @@ M593 X <-- input shaping x-axis | ADV.SET. -> Movement -> Max. Acc
 M593 Y <-- input shaping y-axis | ADV.SET. -> Movement -> Max. Acc
 M851 <-- probe offsets          | ADV.SET. -> Offsets -> Probe offsets
 M900 <-- linear advance k value | ADV.SET. -> Movement
-M19 S7 X <-- Marginx            | Leveling
-M19 S7 Y <-- Marginy            | Leveling
-M19 S7 F <-- Mesh size          | Leveling
-M19 S7 P <-- Probes count       | Leveling
+M19 S7 X <-- Marginx            | Device -> Leveling
+M19 S7 Y <-- Marginy            | Device -> Leveling
+M19 S7 F <-- Mesh size          | Device -> Leveling
+M19 S7 P <-- Probes count       | Device -> Leveling
 ```
