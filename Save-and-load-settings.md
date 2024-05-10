@@ -26,6 +26,7 @@ M593 X F40.00 D0.15
 M593 Y F40.00 D0.15
 M851 X-46.00 Y0.00 Z-1.90
 M900 K0.035
+M19 S7 X0 Y0 F3 P5
 ```
 Please use the decimal values as they are. If no decimals then also no decimals. If .00 is shown please also like this. Hotbed Pid "D" value can only save 1 decimal. So D476.86 what you maybe see with M503 will become D476.9. This is a display limitation of the "dgus" display.
 
@@ -45,4 +46,8 @@ M593 X <-- input shaping x-axis | ADV.SET. -> Movement -> Max. Acc
 M593 Y <-- input shaping y-axis | ADV.SET. -> Movement -> Max. Acc
 M851 <-- probe offsets          | ADV.SET. -> Offsets -> Probe offsets
 M900 <-- linear advance k value | ADV.SET. -> Movement
+M19 S7 X <-- Marginx            | Leveling
+M19 S7 Y <-- Marginy            | Leveling
+M19 S7 S <-- Mesh size          | Leveling
+M19 S7 P <-- Probes count       | Leveling
 ```
