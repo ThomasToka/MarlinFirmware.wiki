@@ -11,8 +11,6 @@ Save works on the first press without problems.
 
 The mesh can not be saved to the SETTINGS.GCO or restored from it. You still have to do a autoleveling run after a firmware upgrade. A save of the mesh to the eeprom is done automatically after a autoleveling run.
 
-For now the meshsize/margins/probecount can not be saved or loaded. This will maybe part of one of the next updates.
-
 The SETTINGS.GCO covers the following variables:
 
 ```
