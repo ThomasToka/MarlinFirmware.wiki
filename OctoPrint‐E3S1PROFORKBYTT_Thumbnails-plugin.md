@@ -1,7 +1,7 @@
 As of v024 MARLIN-E3S1PROFORKBYTT with its OctoPrint-E3S1PROFORKBYTT_Thumbnails plugin is able to stream thumbnails of gcode files loaded in OctoPrint to the display of the printer.
 
 To accomplish this you need the following:
-- MARLIN-E3S1PROFORKBYTT v024 mainboard and screen firmware installed
+- MARLIN-E3S1PROFORKBYTT v024 (or newer) mainboard and screen firmware installed
 - OctoPrint 
 - OctoPrint-E3S1PROFORKBYTT_Thumbnails plugin
 - with one of the printdata postprocessing scripts sliced gcode
