@@ -27,6 +27,7 @@ M593 Y F40.00 D0.15
 M851 X-46.00 Y0.00 Z-1.90
 M900 K0.035
 M19 S7 X0 Y0 F3 P5
+M19 S9 F1
 ```
 Please use the decimal values as they are. If no decimals then also no decimals. If .00 is shown please also like this. Hotbed Pid "D" value can only save 1 decimal. So D476.86 what you maybe see with M503 will become D476.9. This is a display limitation of the "dgus" display.
 
@@ -52,4 +53,5 @@ M19 S7 X <-- Marginx            | Device -> Leveling
 M19 S7 Y <-- Marginy            | Device -> Leveling
 M19 S7 F <-- Mesh size          | Device -> Leveling
 M19 S7 P <-- Probes count       | Device -> Leveling
+M19 S9 F <-- Probes count       | Enable or disable the Z-Raise on printer boot "M19 S9 F0" to disable and "M19 S9 F1" to enable
 ```
