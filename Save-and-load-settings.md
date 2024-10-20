@@ -53,5 +53,5 @@ M19 S7 X <-- Marginx            | Device -> Leveling
 M19 S7 Y <-- Marginy            | Device -> Leveling
 M19 S7 F <-- Mesh size          | Device -> Leveling
 M19 S7 P <-- Probes count       | Device -> Leveling
-M19 S9 F <-- Probes count       | Enable or disable the Z-Raise on printer boot "M19 S9 F0" to disable and "M19 S9 F1" to enable
+M19 S9 F <-- 0 or 1             | Enable or disable the Z-Raise on printer boot "M19 S9 F0" to disable and "M19 S9 F1" to enable
 ```
