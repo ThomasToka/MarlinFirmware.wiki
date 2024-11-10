@@ -76,7 +76,7 @@ To confirm the successful installation, visit the printer's About page. You will
 * open cmd by with Win + s -> open command line
 * type "chkdsk d:" where d: is your sd card
 ![grafik](https://github.com/user-attachments/assets/23c1bdc9-b0f6-4e99-b244-f8668a4a0422)
-* second check if your sd card has a msdos partition table:
+* second check if your sd card has a msdos partition table (MBR):
 * open disc management with "Win + x" -> open disc management
 * navigate to your disc, right mouse button, open properties, click on "Volumes"
 ![grafik](https://github.com/user-attachments/assets/aed8d4ff-63e0-4b94-a977-9796fae0051d)
