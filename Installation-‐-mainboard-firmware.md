@@ -69,3 +69,16 @@ If you have an F1 printer, place the bin file on the root.
 * The firmware will be installed, there is no progress screen - it will simply boot after the firmware has been installed.
 
 To confirm the successful installation, visit the printer's About page. You will see the version number as well as "-byTT".
+
+## Appendix 1: Check if the card is formatted right under Windows:
+
+* first check if the card is fat32 and has a unit allocation size of 4096:
+** open cmd by with Win + s -> open command line
+** type "chkdsk d:" where d: is your sd card
+![grafik](https://github.com/user-attachments/assets/93377eee-b4c3-4885-a150-0bb592b8a7cd)
+* second check if your sd card has a msdos partition table:
+** open disc management with "Win + x" -> open disc management
+** navigate to your disc, right mouse button, open properties, click on "Volumes"
+![grafik](https://github.com/user-attachments/assets/7a734c91-af18-4156-82ca-5959fe33de7c)
+
+
