@@ -75,10 +75,10 @@ To confirm the successful installation, visit the printer's About page. You will
 * first check if the card is fat32 and has a unit allocation size of 4096:
 ** open cmd by with Win + s -> open command line
 ** type "chkdsk d:" where d: is your sd card
-![grafik](https://github.com/user-attachments/assets/93377eee-b4c3-4885-a150-0bb592b8a7cd)
+![grafik](https://github.com/user-attachments/assets/9e89756b-8f48-44fd-a7db-e701ee0c4000)
 * second check if your sd card has a msdos partition table:
 ** open disc management with "Win + x" -> open disc management
 ** navigate to your disc, right mouse button, open properties, click on "Volumes"
-![grafik](https://github.com/user-attachments/assets/7a734c91-af18-4156-82ca-5959fe33de7c)
+![grafik](https://github.com/user-attachments/assets/aed8d4ff-63e0-4b94-a977-9796fae0051d)
 
 
