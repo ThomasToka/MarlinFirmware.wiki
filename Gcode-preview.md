@@ -111,6 +111,11 @@ Orca Slicer v1.9:
 
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/5b60689c-0cb7-4489-bd2f-fb1ac77c8763)
 
+Orca Slicer v.2.x:
+
+![grafik](https://github.com/user-attachments/assets/5069ef2c-943d-429b-b22f-c6ff2e8c3307)
+
+
 Additionally you need to add a ;AFTER_LAYER_CHANGE entry to the Machine G-Code:
 
 ```
