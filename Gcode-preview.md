@@ -225,9 +225,9 @@ The scripts -not the cura script- are also runnable directly with python3.exe to
 
 - generate a gcode setting like shown in those two pictures in your slicer without setting a postprocessing script.
 - export the gcode to the same folder where your printdata script is named test.gcode for simlicity
-so:
+in case of PrusaSlicer:
 C:\Users\YOURUSER\AppData\Roaming\PrusaSlicer\scripts
-and
+in case of OrcaSlicer:
 C:\Users\YOURUSER\AppData\Roaming\OrcaSlicer\user\default\process
 
 - open cmd with administrative rights and navigate to the folder
@@ -242,7 +242,7 @@ Added 240 M117 commands.
 
 or
 
-C:\Users\YOURUSER\AppData\Roaming\OrcaSlicer\user\default\process>python3.exe E3S1PROFORKBYTT_orcaslicer_v18_thumbnail.py test.gcode
+C:\Users\YOURUSER\AppData\Roaming\OrcaSlicer\user\default\process>python3.exe E3S1PROFORKBYTT_orcaslicer_v20_thumbnail.py test.gcode
 Added 241 M117 commands.
 ```
 
