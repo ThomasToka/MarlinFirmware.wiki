@@ -2,7 +2,7 @@ E3S1PROFORKBYTT is cabable of independant dynamic margins for abl and ubl probin
 
 This means that you can set the margins to the maximum value that your hardware allows under accounting of the probe offsets.
 
-To get the lowest possible margins simply set to both of them "0". The firmware will account the lowest possible margins and bounce it to you back and set it. On the S1 Pro this is x=25 and y=42.
+To get the lowest possible margins simply set to both of them "0". The firmware will account the lowest possible margins and bounce it to you back and set it. On the S1 Pro with the stock probe position the expected bounce back is x=25 and y=42.
 
 How the firmware accounts the margins is documented right below.
 
