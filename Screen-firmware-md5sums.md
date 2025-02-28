@@ -9,7 +9,7 @@ https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/md5sums.txt
 
 open powershell.
 
-go to your screen firwmare folder and execute the script.
+go to your screen firmware folder and execute the script.
 `PS F:\> dir`<br>
 `    Directory: F:`<br>
 
