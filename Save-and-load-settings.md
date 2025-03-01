@@ -14,7 +14,7 @@ The mesh can not be saved to the SETTINGS.GCO or restored from it. You still hav
 The SETTINGS.GCO covers the following variables:
 
 ```
-M92 X79.5 Y79.5 Z400.0 E424.9
+M92 X80.0 Y80.0 Z400.0 E424.9
 M201 X1000 Y1000 Z100 E5000
 M203 X1000.00 Y1000.00 Z10.00 E50.00
 M204 P1000.00 R1000.00 T1500.00
