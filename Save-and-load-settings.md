@@ -4,11 +4,13 @@ As of v027 MARLIN-E3S1PROFORK-BYTT is capable of saving and loading the leveling
 
 As of v034 MARLIN-E3S1PROFORK-BYTT has smooth linear advance with a TAU of 0.020 enabled by default. Read more about it here: https://github.com/MarlinFirmware/Marlin/pull/27710
 
-Important: Please update your SETTINGS.GCO if you want to use the Save and Load Settings function with v034 after the Upgrade. Update the M900 and add the default TAU0.020 like:
-before v034:
+Important: Please update your SETTINGS.GCO if you want to use the Save and Load Settings function with v034 after the Upgrade. 
+Update the M900 and add the default TAU0.020 like:
+
+- before v034:
 M900 K0.035
 
-as of v034:
+- as of v034:
 M900 K0.035 TAU0.020
 
 With this you can load your old settings from this file after a upgrade on the "Restore All Set." site (Settings -> ADV.Set -> Restore All Set.). 
