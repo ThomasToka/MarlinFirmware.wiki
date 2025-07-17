@@ -2,6 +2,15 @@ As of v025 MARLIN-E3S1PROFORK-BYTT is capable of saving and loading settings fro
 
 As of v027 MARLIN-E3S1PROFORK-BYTT is capable of saving and loading the leveling paramters (not the mesh itself) with the M19 function.
 
+As of v034 MARLIN-E3S1PROFORK-BYTT has smooth linear advance with a TAU of 0.020 enabled by default. Read more about it here: https://github.com/MarlinFirmware/Marlin/pull/27710
+
+Important: Please update your SETTINGS.GCO if you want to use the Save and Load Settings function with v034 after the Upgrade. Update the M900 and add the default TAU0.020 like:
+before v034:
+M900 K0.035
+
+as of v034:
+M900 K0.035 TAU0.020
+
 With this you can load your old settings from this file after a upgrade on the "Restore All Set." site (Settings -> ADV.Set -> Restore All Set.). 
 The save is done on the same site.
 
@@ -25,7 +34,7 @@ M304 P127.12 I23.03 D476.8
 M593 X F40.00 D0.15
 M593 Y F40.00 D0.15
 M851 X-46.00 Y0.00 Z-1.90
-M900 K0.035
+M900 K0.035 TAU0.020
 M19 S7 X0 Y0 F3 P5
 M19 S9 F1
 ```
@@ -37,21 +46,22 @@ You can pull the values either with a terminal (M503) or over the touch display.
 The corresponding sites if available on the touch where you find your actual values are after the "|" if available.
 
 ```
-M92 <-- esteps                  | ADV.SET. -> Movement -> TX Rto
-M201 <-- max acceleration       | ADV.SET. -> Movement -> Max. Acc
-M203 <-- max speed              | ADV.SET. -> Movement -> Max. speed
+M92 <-- esteps                    | ADV.SET. -> Movement -> TX Rto
+M201 <-- max acceleration         | ADV.SET. -> Movement -> Max. Acc
+M203 <-- max speed                | ADV.SET. -> Movement -> Max. speed
 M204 <-- default acceleration
-M205 <-- jerk                   | ADV.SET. -> Movement -> Max.corner SP
-M206 <-- home offsets           | ADV.SET. -> Offsets -> Home offsets
-M301 <-- pid hotend             | ADV.SET. -> Temp.Pid -> Temp.Pid
-M304 <-- pid hotbed             | ADV.SET. -> Temp.Pid -> Temp.Pid
-M593 X <-- input shaping x-axis | ADV.SET. -> Movement -> Max. Acc
-M593 Y <-- input shaping y-axis | ADV.SET. -> Movement -> Max. Acc
-M851 <-- probe offsets          | ADV.SET. -> Offsets -> Probe offsets
-M900 <-- linear advance k value | ADV.SET. -> Movement
-M19 S7 X <-- Marginx            | Device -> Leveling
-M19 S7 Y <-- Marginy            | Device -> Leveling
-M19 S7 F <-- Mesh size          | Device -> Leveling
-M19 S7 P <-- Probes count       | Device -> Leveling
-M19 S9 F <-- 0 or 1             | Enable or disable the Z-Raise on printer boot "M19 S9 F0" to disable and "M19 S9 F1" to enable
+M205 <-- jerk                     | ADV.SET. -> Movement -> Max.corner SP
+M206 <-- home offsets             | ADV.SET. -> Offsets -> Home offsets
+M301 <-- pid hotend               | ADV.SET. -> Temp.Pid -> Temp.Pid
+M304 <-- pid hotbed               | ADV.SET. -> Temp.Pid -> Temp.Pid
+M593 X <-- input shaping x-axis   | ADV.SET. -> Movement -> Max. Acc
+M593 Y <-- input shaping y-axis   | ADV.SET. -> Movement -> Max. Acc
+M851 <-- probe offsets            | ADV.SET. -> Offsets -> Probe offsets
+M900 K <-- LA K value             | ADV.SET. -> Movement
+M900 TAU <-- LA TAU value         | ADV.SET. -> Movement
+M19 S7 X <-- Marginx              | Device -> Leveling
+M19 S7 Y <-- Marginy              | Device -> Leveling
+M19 S7 F <-- Mesh size            | Device -> Leveling
+M19 S7 P <-- Probes count         | Device -> Leveling
+M19 S9 F <-- 0 or 1               | Enable or disable the Z-Raise on printer boot "M19 S9 F0" to disable and "M19 S9 F1" to enable
 ```
