@@ -1,4 +1,4 @@
-1. Move all the wheels on the bed to compress the springs fully, until you cannot turn them anymore, but do not force them or you can break them
+1. With the machine off, move all the wheels on the bed to compress the springs fully, until you cannot turn them anymore, but do not force them or you can break them
 ![IMG_20230929_162947918](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/216ae6c6-c16a-4c50-8c37-ba90df2a9df4)
 
 2. Back each out 1.5 - 2 turns
