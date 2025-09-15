@@ -117,7 +117,7 @@ Recv: //action:notification Settings Stored
 Recv: //action:notification Settings Stored
 ```
 
-## Appendix 3: Bootloader filename remebering:
+## Appendix 3: Bootloader filename remembering:
 
 * the bootloader always remembers the last flashed filename (eg. firmware-20250717-214027-E3S1Pro-abl-v034-F4.bin)
 * if you had a "bad flash" or simply want to reinstall the actual release file you need to rename the file if you had this file flashed already like
