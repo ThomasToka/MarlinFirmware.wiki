@@ -81,4 +81,39 @@ To confirm the successful installation, visit the printer's About page. You will
 * navigate to your disc, right mouse button, open properties, click on "Volumes"
 ![grafik](https://github.com/user-attachments/assets/aed8d4ff-63e0-4b94-a977-9796fae0051d)
 
+## Appendix 2: Check with Octoprint if the mainboard flashes:
+
+* shut down printer, it disconnects from octoprint
+* go to the terminal tab and "clear all"
+* as soon as you power on your printer and the connect button appears, connect (you need to be fast!)
+* you should see something like this:
+
+```
+Trying port /dev/ttyUSB0, baudrate 115200
+Connecting to port /dev/ttyUSB0, baudrate 115200
+Handshake attempt #1 with timeout 2.0s
+Connected to: Serial<id=0xecb4dfa0, open=True>(port='/dev/ttyUSB0', baudrate=115200, bytesize=8, parity='N', stopbits=1, timeout=2.0, xonxoff=False, rtscts=False, dsrdtr=False), starting monitor
+Send: N0 M110 N0*125
+Recv: fileName=[0:/STM32F4_UPDATE/firmware-20250914-180301-E3S1Pro-abl-v034-F4.bin]
+Recv: Start copy app ...
+Handshake attempt #2 with timeout 2.0s
+Send: N0 M110 N0*125
+Recv: Running APP Data...
+Recv: start
+Changing monitoring state from "Detecting serial connection" to "Operational"
+Recv:  External Reset
+Send: N0 M110 N0*125
+Recv: Marlin abl-v034-byTT
+Recv: echo: Last Updated: 2025-06-29 | Author: Thomas Toka fork
+Recv: echo: Compiled: Sep 14 2025 18:02:29
+Recv: echo: Free Memory: 25835  PlannerBufferBytes: 2240
+Recv: Warning:EEPROM Corrupt
+Recv: //action:notification Hardcoded Default Settings Loaded
+Recv: echo:Hardcoded Default Settings Loaded
+Recv: //action:notification Hardcoded Default Settings Loaded
+Recv: echo:Hardcoded Default Settings Loaded
+Recv: echo:Settings Stored (757 bytes; crc 33562)
+Recv: //action:notification Settings Stored
+Recv: //action:notification Settings Stored
+```
 
