@@ -142,4 +142,4 @@ also not possible:
 firmware-20250717-214027-E3S1Pro-abl-v034.bin
 firmware-20250717-214027-E3S1Pro-abl-v034.bin
 ```
-Hope it is clear the it only remembers the last flashed filename!
+Hope it is clear that it only remembers the last flashed filename!
