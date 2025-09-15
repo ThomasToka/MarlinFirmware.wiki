@@ -81,12 +81,12 @@ To confirm the successful installation, visit the printer's About page. You will
 * navigate to your disc, right mouse button, open properties, click on "Volumes"
 ![grafik](https://github.com/user-attachments/assets/aed8d4ff-63e0-4b94-a977-9796fae0051d)
 
-## Appendix 2: Check with Octoprint if the mainboard flashes:
+## Appendix 2: Check with Octoprint Or Pronterface if the mainboard flashes:
 
-* shut down printer, it disconnects from octoprint
-* go to the terminal tab and "clear all"
+* shut down printer, it disconnects from octoprint/pronterface
+* go to the terminal (in case of octoprint) tab and "clear all"
 * as soon as you power on your printer and the connect button appears, connect (you need to be fast!)
-* you should see something like this:
+* you should see something like this in octoprint and similar in the pronterface terminal:
 
 ```
 Trying port /dev/ttyUSB0, baudrate 115200
