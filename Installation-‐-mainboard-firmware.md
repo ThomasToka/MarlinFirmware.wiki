@@ -117,3 +117,29 @@ Recv: //action:notification Settings Stored
 Recv: //action:notification Settings Stored
 ```
 
+## Appendix 3: Bootloader filename remebering:
+
+* the bootloader always remembers the last flashed filename (eg. firmware-20250717-214027-E3S1Pro-abl-v034-F4.bin)
+* if you had a "bad flash" or simply want to reinstall the actual release file you need to rename the file if you had this file flashed already like
+firmware-20250717-214027-E3S1Pro-abl-v034-F4-1.bin 
+* it does not matter what you change in the end section. for example you could also do "firmware-20250717-214027-E3S1Pro-abl-v034-F5.bin"
+* so the F4 for example is only a visual thing and F5 is not processed in any form by the mainboard like F4. its only the filename..
+* firmware-20250717-214027-E3S1Pro-abl-v034.bin will also work as a new filename as far as the bin itsself ist he right one..
+```
+summarize for concurrent flashes:
+
+possible:
+firmware-20250717-214027-E3S1Pro-abl-v034-F4.bin
+firmware-20250717-214027-E3S1Pro-abl-v034.bin
+firmware-20250717-214027-E3S1Pro-abl-v034-F4.bin
+firmware-20250717-214027-E3S1Pro-abl-v034.bin
+
+not possible:
+firmware-20250717-214027-E3S1Pro-abl-v034-F4.bin
+firmware-20250717-214027-E3S1Pro-abl-v034-F4.bin
+
+also not possible:
+firmware-20250717-214027-E3S1Pro-abl-v034.bin
+firmware-20250717-214027-E3S1Pro-abl-v034.bin
+```
+Hope it is clear the it only remembers the last flashed filename!
