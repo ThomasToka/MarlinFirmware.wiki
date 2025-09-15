@@ -124,7 +124,7 @@ Recv: //action:notification Settings Stored
 firmware-20250717-214027-E3S1Pro-abl-v034-F4-1.bin 
 * it does not matter what you change in the end section. for example you could also do "firmware-20250717-214027-E3S1Pro-abl-v034-F5.bin"
 * so the F4 for example is only a visual thing and F5 is not processed in any form by the mainboard like F4. its only the filename..
-* firmware-20250717-214027-E3S1Pro-abl-v034.bin will also work as a new filename as far as the bin itsself ist he right one..
+* firmware-20250717-214027-E3S1Pro-abl-v034.bin will also work as a new filename as far as the bin itsself is the right one..
 ```
 summarize for concurrent flashes:
 
