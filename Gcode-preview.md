@@ -176,6 +176,46 @@ Example for copy and paste (change accordingly for your user and python3.exe fol
 ```
 "C:\Users\YOURUSER\AppData\Local\Microsoft\WindowsApps\python3.exe" "C:\Users\YOURUSER\AppData\Roaming\SuperSlicer\E3S1PROFORKBYTT_printdata_superslicer_thumbnail.py"
 ```
+### Creality Print 6.3
+
+- "YOURUSER" is a placeholder for your real Windows User in the following. Change it to your user.
+
+- install python 3 over the Windows App Store or like in case of an other OS with your favorite method
+
+- install Pillow in your administrative cmd or shell with "pip install Pillow"
+
+![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/3d63ebc4-aba7-4d10-b93a-9f002db735fc)
+
+- download the gcode manipulation script and put it in "C:\Users\YOURUSER\AppData\Roaming\Creality\Creality Print\6.0\user\default\process\"
+
+Additionally you need to add a ;AFTER_LAYER_CHANGE entry to the Machine G-Code:
+
+```
+;AFTER_LAYER_CHANGE
+;[layer_z]
+```
+![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/2e0ea579-fb03-421f-991d-ade2969ad5e3)
+
+- under Preview -> Others set the postprocessing script:
+
+<img width="677" height="213" alt="grafik" src="https://github.com/user-attachments/assets/3a7181aa-f9ab-4daf-aae5-bcabf4bb4e72" />
+
+"C:\Users\YOURUSER\AppData\Local\Microsoft\WindowsApps\python3.exe" "C:\Users\YOURUSER\AppData\Roaming\Creality\Creality Print\6.0\user\default\process\E3S1PROFORKBYTT_printdata_creality_print_6_thumbnail.py";
+
+Example for copy and paste (change accordingly for your user, python3.exe folder and OrcaSlicer version):
+
+Windows:
+```
+"C:\Users\YOURUSER\AppData\Local\Microsoft\WindowsApps\python3.exe" "C:\Users\YOURUSER\AppData\Roaming\Creality\Creality Print\6.0\user\default\process\E3S1PROFORKBYTT_printdata_creality_print_6_thumbnail.py";
+```
+
+Mac (the tilde is important!):
+```
+python3 ~/Desktop/E3S1PROFORKBYTT_printdata_creality_print_6_thumbnail.py
+```
+
+- the script for Creality Print 6.3: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_printdata_creality_print_6_thumbnail.py
+
 
 ### Appendix 1: Findings i made during the development:
 
