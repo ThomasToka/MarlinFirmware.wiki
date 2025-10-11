@@ -194,7 +194,7 @@ Additionally you need to add a ;AFTER_LAYER_CHANGE entry to the Machine G-Code:
 ;AFTER_LAYER_CHANGE
 ;[layer_z]
 ```
-![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/2e0ea579-fb03-421f-991d-ade2969ad5e3)
+<img width="1263" height="651" alt="grafik" src="https://github.com/user-attachments/assets/0a75ba21-62ca-43a5-8906-62d1f190c79b" />
 
 - under Preview -> Others set the postprocessing script:
 
