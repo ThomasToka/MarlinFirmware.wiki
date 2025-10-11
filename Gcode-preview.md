@@ -194,7 +194,7 @@ Additionally you need to add a ;AFTER_LAYER_CHANGE entry to the Machine G-Code:
 ;AFTER_LAYER_CHANGE
 ;[layer_z]
 ```
-<img width="1263" height="651" alt="grafik" src="https://github.com/user-attachments/assets/0a75ba21-62ca-43a5-8906-62d1f190c79b" />
+<img width="800" height="410" alt="grafik" src="https://github.com/user-attachments/assets/b7a4436a-116a-40c5-a566-38f7ca33c0c3" />
 
 - under Global set the postprocessing script:
 
