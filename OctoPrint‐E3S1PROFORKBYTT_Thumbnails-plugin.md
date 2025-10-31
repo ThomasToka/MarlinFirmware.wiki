@@ -13,7 +13,9 @@ To accomplish this you need the following:
 ### Installation:
 
 1) Install OctoPrint and disable all M73 sending Plugins like (Print time genius, Display progress on display)
+
 2) Download the OctoPrint Plugin here: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/OctoPrint-E3S1PROFORKBYTT_Thumbnails.zip
+
 2a) As of Pip 23 it is needed to add "--no-build-isolation" to the Plugin Manager config:
 <img width="977" height="710" alt="grafik" src="https://github.com/user-attachments/assets/4f0539ad-8d06-4b66-bdbb-125fa9e72636" />
 
