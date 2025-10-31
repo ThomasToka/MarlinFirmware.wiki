@@ -17,7 +17,8 @@ To accomplish this you need the following:
 2) Download the OctoPrint Plugin here: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/OctoPrint-E3S1PROFORKBYTT_Thumbnails.zip
 
 2a) As of Pip 23 it is needed to add "--no-build-isolation" to the Plugin Manager config:
-<img width="977" height="710" alt="grafik" src="https://github.com/user-attachments/assets/4f0539ad-8d06-4b66-bdbb-125fa9e72636" />
+<img width="880" height="716" alt="grafik" src="https://github.com/user-attachments/assets/1c7aa20d-4ae4-43ad-95eb-c1554013c996" />
+
 
 <img width="557" height="871" alt="grafik" src="https://github.com/user-attachments/assets/3aebd6d7-d5d8-4682-9c93-d54cf3e0dd6a" />
 
