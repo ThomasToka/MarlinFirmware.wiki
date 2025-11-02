@@ -2,19 +2,21 @@ As of v025 MARLIN-E3S1PROFORK-BYTT is capable of saving and loading settings fro
 
 As of v027 MARLIN-E3S1PROFORK-BYTT is capable of saving and loading the leveling paramters (not the mesh itself) with the M19 function.
 
-As of v034 MARLIN-E3S1PROFORK-BYTT has smooth linear advance with a TAU of 0.020 enabled by default. Read more about it here: https://github.com/MarlinFirmware/Marlin/pull/27710
+v034 and v035 of MARLIN-E3S1PROFORK-BYTT have smooth linear advance with a TAU of 0.020 enabled by default. Read more about it here: https://github.com/MarlinFirmware/Marlin/pull/27710
+v036 removed it again as it is broken upstream.
 
-Important: Please update your SETTINGS.GCO if you want to use the Save and Load Settings function with v034 after the Upgrade. 
-Update the M900 and add the default TAU0.020 like:
+Important: If you upgrade from v034 or v035: Update your SETTINGS.GCO and remove the TAU from M900:
 
 - before v034:
 M900 K0.035
-
-- as of v034:
+- v034 and v035:
 M900 K0.035 TAU0.020
-
 - as of v036:
 M900 K0.035
+
+If you upgrade from v033 or before nothing has to be changed.
+
+Maybe sometime i will add it again.
 
 With this you can load your old settings from this file after a upgrade on the "Restore All Set." site (Settings -> ADV.Set -> Restore All Set.). 
 The save is done on the same site.
