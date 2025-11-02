@@ -41,7 +41,7 @@ M304 P127.12 I23.03 D476.8
 M593 X F40.00 D0.15
 M593 Y F40.00 D0.15
 M851 X-46.00 Y0.00 Z-1.90
-M900 K0.035 TAU0.020
+M900 K0.035
 M19 S7 X0 Y0 F3 P5
 M19 S9 F1
 ```
@@ -65,10 +65,9 @@ M593 X <-- input shaping x-axis   | ADV.SET. -> Movement -> Max. Acc
 M593 Y <-- input shaping y-axis   | ADV.SET. -> Movement -> Max. Acc
 M851 <-- probe offsets            | ADV.SET. -> Offsets -> Probe offsets
 M900 K <-- LA K value             | ADV.SET. -> Movement
-M900 TAU <-- LA TAU value         | ADV.SET. -> Movement
 M19 S7 X <-- Marginx              | Device -> Leveling
 M19 S7 Y <-- Marginy              | Device -> Leveling
 M19 S7 F <-- Mesh size            | Device -> Leveling
 M19 S7 P <-- Probes count         | Device -> Leveling
-M19 S9 F <-- 0 or 1               | Enable or set the Boot Z-Raise on printer boot "M19 S9 F0" to disable and "M19 S9 Fx" to enable.
+M19 S9 F <-- 0 or 1               | Enable or set the Boot Z-Raise on printer boot "M19 S9 F0" to disable and "M19 S9 F1" to enable.
 ```
