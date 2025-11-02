@@ -13,6 +13,9 @@ M900 K0.035
 - as of v034:
 M900 K0.035 TAU0.020
 
+- as of v036:
+M900 K0.035
+
 With this you can load your old settings from this file after a upgrade on the "Restore All Set." site (Settings -> ADV.Set -> Restore All Set.). 
 The save is done on the same site.
 
