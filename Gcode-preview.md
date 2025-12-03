@@ -216,7 +216,6 @@ python3 ~/Desktop/E3S1PROFORKBYTT_printdata_creality_print_6_thumbnail.py
 
 - the script for Creality Print 6.3: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_printdata_creality_print_6_thumbnail.py
 
-###################
 ### Baumbu Studio 2.4
 
 - "YOURUSER" is a placeholder for your real Windows User in the following. Change it to your user.
@@ -229,7 +228,7 @@ python3 ~/Desktop/E3S1PROFORKBYTT_printdata_creality_print_6_thumbnail.py
 
 - download the gcode manipulation script and put it in "C:\Users\YOURUSER\AppData\Roaming\BambuStudio\user\default\process\"
 
-Additionally you need to add a ;AFTER_LAYER_CHANGE entry to the Machine G-Code:
+- additionally you need to add a ;AFTER_LAYER_CHANGE entry to the Machine G-Code:
 
 ```
 ;AFTER_LAYER_CHANGE
@@ -256,8 +255,6 @@ python3 ~/Desktop/E3S1PROFORKBYTT_printdata_bambustudio_thumbnail.py
 ```
 
 - the script for Bambustudio 2.4.x: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_printdata_bambustudio_thumbnail.py
-
-##################
 
 ### Appendix 1: Findings i made during the development:
 
