@@ -216,7 +216,7 @@ python3 ~/Desktop/E3S1PROFORKBYTT_printdata_creality_print_6_thumbnail.py
 
 - the script for Creality Print 6.3: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_printdata_creality_print_6_thumbnail.py
 
-### Baumbu Studio 2.4
+### Bambu Studio 2.4
 
 Important: Bambu Studio uses a 50px x 50px thumbnail that i have to scale up to 250px x 250px to fit on our display.
 So the generated thumbnail will by design be blurry for now. 
