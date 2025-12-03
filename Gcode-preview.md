@@ -242,7 +242,7 @@ If Bambu Studio devs add a possiblity to set the size like orca does i will adju
 
 - under Global set the postprocessing script:
 
-<img width="416" height="820" alt="bambu_studio_2" src="https://github.com/user-attachments/assets/e608f64b-5863-4370-a426-c47ac98286e9" />
+<img width="421" height="853" alt="bambu_studio_2" src="https://github.com/user-attachments/assets/82a492db-eef3-4294-9b82-1e4b6f553270" />
 
 "C:\Users\YOURUSER\AppData\Local\Microsoft\WindowsApps\python3.exe" "C:\Users\YOURUSER\AppData\Roaming\BambuStudio\user\default\process\E3S1PROFORKBYTT_printdata_bambustudio_thumbnail.py";
 
