@@ -218,6 +218,10 @@ python3 ~/Desktop/E3S1PROFORKBYTT_printdata_creality_print_6_thumbnail.py
 
 ### Baumbu Studio 2.4
 
+Important: Bambu Studio uses a 50px x 50px thumbnail that i have to scale up to 250px x 250px to fit on our display.
+So the generated thumbnail will by design be blurry for now. 
+If Bambu Studio devs add a possiblity to set the size like orca does i will adjust this script.
+
 - "YOURUSER" is a placeholder for your real Windows User in the following. Change it to your user.
 
 - install python 3 over the Windows App Store or like in case of an other OS with your favorite method
