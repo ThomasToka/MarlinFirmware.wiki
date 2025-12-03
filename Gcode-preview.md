@@ -216,6 +216,48 @@ python3 ~/Desktop/E3S1PROFORKBYTT_printdata_creality_print_6_thumbnail.py
 
 - the script for Creality Print 6.3: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_printdata_creality_print_6_thumbnail.py
 
+###################
+### Baumbu Studio 2.4
+
+- "YOURUSER" is a placeholder for your real Windows User in the following. Change it to your user.
+
+- install python 3 over the Windows App Store or like in case of an other OS with your favorite method
+
+- install Pillow in your administrative cmd or shell with "pip install Pillow"
+
+![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/3d63ebc4-aba7-4d10-b93a-9f002db735fc)
+
+- download the gcode manipulation script and put it in "C:\Users\YOURUSER\AppData\Roaming\BambuStudio\user\default\process\"
+
+Additionally you need to add a ;AFTER_LAYER_CHANGE entry to the Machine G-Code:
+
+```
+;AFTER_LAYER_CHANGE
+;[layer_z]
+```
+<img width="733" height="793" alt="bambu_studio_1" src="https://github.com/user-attachments/assets/97e66422-65c2-4bf0-b659-3fcafd4124ab" />
+
+- under Global set the postprocessing script:
+
+<img width="416" height="820" alt="bambu_studio_2" src="https://github.com/user-attachments/assets/e608f64b-5863-4370-a426-c47ac98286e9" />
+
+"C:\Users\YOURUSER\AppData\Local\Microsoft\WindowsApps\python3.exe" "C:\Users\YOURUSER\AppData\Roaming\BambuStudio\user\default\process\E3S1PROFORKBYTT_printdata_bambustudio_thumbnail.py";
+
+Example for copy and paste (change accordingly for your user, python3.exe folder and OrcaSlicer version):
+
+Windows:
+```
+"C:\Users\YOURUSER\AppData\Local\Microsoft\WindowsApps\python3.exe" "C:\Users\YOURUSER\AppData\Roaming\BambuStudio\user\default\process\E3S1PROFORKBYTT_printdata_bambustudio_thumbnail.py";
+```
+
+Mac (the tilde is important!):
+```
+python3 ~/Desktop/E3S1PROFORKBYTT_printdata_bambustudio_thumbnail.py
+```
+
+- the script for Bambustudio 2.4.x: https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTT_printdata_bambustudio_thumbnail.py
+
+##################
 
 ### Appendix 1: Findings i made during the development:
 
