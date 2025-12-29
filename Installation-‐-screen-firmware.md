@@ -58,7 +58,7 @@ You should now have a 2GB partition on your card which is visible in File Explor
 **!!!!!!! NEVER REMOVE THE SCREEN CABLE WHILST THE PRINTER IS SWITCHED ON !!!!!!!**
 
 
-Download the ZIP archive from Git. This will be named something similar to; Ender-3S1-3S1_Pro_HighSpeed_E3S1PROFORKBYTT_V003_fixed.zip
+Download the ZIP archive from Git. This will be named something similar to: Ender-3S1_Pro_HighSpeed_E3S1PROFORKBYTT_Pro_Plus_v037.zip
 
 https://github.com/ThomasToka/MarlinFirmware/releases
 
