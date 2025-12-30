@@ -393,7 +393,15 @@ C:\Users\YOURUSER\AppData\Local\Microsoft\WindowsApps\python3.exe
 - you can trigger other windows store versions with their version number 
 ```
 C:\Users\YOURUSER>where python3.13.exe
-C:\Users\YOURUSER\AppData\Local\Microsoft\WindowsApps\python3.exe
+C:\Users\YOURUSER\AppData\Local\Microsoft\WindowsApps\python3.13.exe
+
+C:\Users\YOURUSER>python3.13.exe
+Python 3.13.9 (tags/v3.13.9:8183fa5, Oct 14 2025, 14:09:13) [MSC v.1944 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license" for more information.
+>>> exit()
+
+C:\Users\YOURUSER>
+
 ```
 Updating pip for python3.13.exe and the matching Pillow
 
