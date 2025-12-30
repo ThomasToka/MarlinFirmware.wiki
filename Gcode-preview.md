@@ -443,3 +443,30 @@ Requirement already satisfied: Pillow in c:\users\YOURUSER\appdata\local\package
 ```
 "C:\Users\YOURUSER\AppData\Local\Microsoft\WindowsApps\python3.13.exe" "C:\Users\YOURUSER\AppData\Roaming\OrcaSlicer\user\default\process\E3S1PROFORKBYTT_printdata_orcaslicer_v20_thumbnail.py";
 ```
+
+Additionally i tested the python 3.14 release from the python page.
+Works the same without errors:
+```
+C:\Users\YOURUSER>C:\Users\YOURUSER\AppData\Local\Programs\Python\Python314\python.exe
+Python 3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license" for more information.
+>>> exit
+
+C:\Users\YOURUSER>C:\Users\YOURUSER\AppData\Local\Programs\Python\Python314\python.exe  -m pip install --upgrade pip
+Requirement already satisfied: pip in c:\users\youruser\appdata\local\programs\python\python314\lib\site-packages (25.3)
+
+C:\Users\YOURUSER>C:\Users\YOURUSER\AppData\Local\Programs\Python\Python314\python.exe -m pip install Pillow
+Collecting Pillow
+  Downloading pillow-12.0.0-cp314-cp314-win_amd64.whl.metadata (9.0 kB)
+Downloading pillow-12.0.0-cp314-cp314-win_amd64.whl (7.1 MB)
+   ---------------------------------------- 7.1/7.1 MB 10.5 MB/s  0:00:00
+Installing collected packages: Pillow
+Successfully installed Pillow-12.0.0
+
+C:\Users\YOURUSER>C:\Users\master\AppData\Local\Programs\Python\Python314\python.exe -m pip install --upgrade Pillow
+Requirement already satisfied: Pillow in c:\users\youruser\appdata\local\programs\python\python314\lib\site-packages (12.0.0)
+```
+- after this you can use this python version in your slicer like:
+```
+"C:\Users\YOURUSER\AppData\Local\Programs\Python\Python314\python.exe" "C:\Users\YOURUSER\AppData\Roaming\OrcaSlicer\user\default\process\E3S1PROFORKBYTT_printdata_orcaslicer_v20_thumbnail.py";
+```
