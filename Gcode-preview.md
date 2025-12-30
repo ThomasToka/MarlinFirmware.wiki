@@ -463,7 +463,7 @@ Downloading pillow-12.0.0-cp314-cp314-win_amd64.whl (7.1 MB)
 Installing collected packages: Pillow
 Successfully installed Pillow-12.0.0
 
-C:\Users\YOURUSER>C:\Users\master\AppData\Local\Programs\Python\Python314\python.exe -m pip install --upgrade Pillow
+C:\Users\YOURUSER>C:\Users\YOURUSER\AppData\Local\Programs\Python\Python314\python.exe -m pip install --upgrade Pillow
 Requirement already satisfied: Pillow in c:\users\youruser\appdata\local\programs\python\python314\lib\site-packages (12.0.0)
 ```
 - after this you can use this python version in your slicer like:
