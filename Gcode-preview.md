@@ -373,3 +373,59 @@ Postprocessing for orca and prusa slicer is entered like this:
 ```
 python3 ~/Desktop/E3S1PROFORKBYTT_printdata_orcaslicer_v19_thumbnail.py
 ```
+
+### Appendix 6: Using python3.13 on Windows.
+
+Basics:
+
+- Windows defaults always to the smallerst installed python version.
+```
+C:\Users\YOURUSER>where python3.exe
+C:\Users\YOURUSER\AppData\Local\Microsoft\WindowsApps\python3.exe
+```
+
+- you can trigger other windows store versions with their version number 
+```
+C:\Users\YOURUSER>where python3.13.exe
+C:\Users\YOURUSER\AppData\Local\Microsoft\WindowsApps\python3.exe
+```
+Updating pip for python3.13.exe and the matching Pillow
+
+```
+C:\Users\YOURUSER>python3.13 -m pip install --upgrade pip
+Defaulting to user installation because normal site-packages is not writeable
+Requirement already satisfied: pip in c:\program files\windowsapps\pythonsoftwarefoundation.python.3.13_3.13.2544.0_x64__qbz5n2kfra8p0\lib\site-packages (25.2)
+Collecting pip
+  Downloading pip-25.3-py3-none-any.whl.metadata (4.7 kB)
+Downloading pip-25.3-py3-none-any.whl (1.8 MB)
+   ---------------------------------------- 1.8/1.8 MB 10.5 MB/s  0:00:00
+Installing collected packages: pip
+  WARNING: The scripts pip.exe, pip3.13.exe and pip3.exe are installed in 'C:\Users\YOURUSER\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\Scripts' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+Successfully installed pip-25.3
+
+[notice] A new release of pip is available: 25.2 -> 25.3
+[notice] To update, run: C:\Users\YOURUSER\AppData\Local\Microsoft\WindowsApps\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\python.exe -m pip install --upgrade pip
+
+C:\Users\YOURUSER>python3.13 -m pip install --upgrade pip
+Defaulting to user installation because normal site-packages is not writeable
+Requirement already satisfied: pip in c:\users\YOURUSER\appdata\local\packages\pythonsoftwarefoundation.python.3.13_qbz5n2kfra8p0\localcache\local-packages\python313\site-packages (25.3)
+
+C:\Users\YOURUSER>python3.13 -m pip install Pillow
+Defaulting to user installation because normal site-packages is not writeable
+Collecting Pillow
+  Downloading pillow-12.0.0-cp313-cp313-win_amd64.whl.metadata (9.0 kB)
+Downloading pillow-12.0.0-cp313-cp313-win_amd64.whl (7.0 MB)
+   ---------------------------------------- 7.0/7.0 MB 5.9 MB/s  0:00:01
+Installing collected packages: Pillow
+Successfully installed Pillow-12.0.0
+
+C:\Users\YOURUSER>python3.13 -m pip install --upgrade Pillow
+Defaulting to user installation because normal site-packages is not writeable
+Requirement already satisfied: Pillow in c:\users\YOURUSER\appdata\local\packages\pythonsoftwarefoundation.python.3.13_qbz5n2kfra8p0\localcache\local-packages\python313\site-packages (12.0.0)
+```
+
+- after this you can use this python version in your slicer like:
+```
+"C:\Users\YOURUSER\AppData\Local\Microsoft\WindowsApps\python3.13.exe" "C:\Users\YOURUSER\AppData\Roaming\OrcaSlicer\user\default\process\E3S1PROFORKBYTT_printdata_orcaslicer_v20_thumbnail.py";
+```
