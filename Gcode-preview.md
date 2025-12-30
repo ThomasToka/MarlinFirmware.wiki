@@ -403,7 +403,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 C:\Users\YOURUSER>
 
 ```
-Updating pip for python3.13.exe and the matching Pillow
+Updating pip for python3.13.exe and the matching Pillow:
 
 ```
 C:\Users\YOURUSER>python3.13 -m pip install --upgrade pip
