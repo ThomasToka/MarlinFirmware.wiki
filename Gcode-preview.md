@@ -380,6 +380,12 @@ Basics:
 
 - Windows defaults always to the smallerst installed python version.
 ```
+C:\Users\YOURUSER>python3.exe
+Python 3.12.11 (main, Jun  7 2025, 12:31:44)  [GCC 15.1.0 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license" for more information.
+>>>exit()
+C:\Users\YOURUSER
+
 C:\Users\YOURUSER>where python3.exe
 C:\Users\YOURUSER\AppData\Local\Microsoft\WindowsApps\python3.exe
 ```
