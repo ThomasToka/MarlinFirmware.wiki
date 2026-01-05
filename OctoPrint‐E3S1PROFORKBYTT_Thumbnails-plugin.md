@@ -64,5 +64,13 @@ Two files are created on the sdcard and directly deleted after the thumbnail tra
 So dont have files on the card that are called "OCTODGUS.GCO" or "TEMP.GCO". 
 Both will be overwritten and deleted.
 
+### Appendix 3: Pillow fails to install during installation with Octoprint 1.11.5
 
+I had to login to my pi and install Pillow manually in the octopi env:
+
+```
+source /home/pi/oprint/bin/activate
+pip install --upgrade pip
+pip install Pillow
+```
 
