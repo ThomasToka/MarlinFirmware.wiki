@@ -218,8 +218,6 @@ python3 ~/Desktop/E3S1PROFORKBYTT_printdata_creality_print_6_thumbnail.py
 
 ### Creality Print 7.x
 
-!!! For simplicity i will reuse the Creality Print 6.x pics !!!
-
 - "YOURUSER" is a placeholder for your real Windows User in the following. Change it to your user.
 
 - install python 3 over the Windows App Store or like in case of an other OS with your favorite method
@@ -236,11 +234,11 @@ Additionally you need to add a ;AFTER_LAYER_CHANGE entry to the Machine G-Code:
 ;AFTER_LAYER_CHANGE
 ;[layer_z]
 ```
-<img width="1260" height="654" alt="grafik" src="https://github.com/user-attachments/assets/89b23843-b2ce-41d8-a549-da2d6c7270a3" />
+<img width="400" height="115" alt="grafik" src="https://github.com/user-attachments/assets/f973ade7-137e-4668-b1bf-bf6699f85c4e" />
 
 - under Global set the postprocessing script:
 
-<img width="677" height="213" alt="grafik" src="https://github.com/user-attachments/assets/3a7181aa-f9ab-4daf-aae5-bcabf4bb4e72" />
+<img width="400" height="127" alt="grafik" src="https://github.com/user-attachments/assets/b7a64fc0-ded7-436a-bc0a-821b25013245" />
 
 "C:\Users\YOURUSER\AppData\Local\Microsoft\WindowsApps\python3.exe" "C:\Users\YOURUSER\AppData\Roaming\Creality\Creality Print\7.0\user\default\process\E3S1PROFORKBYTT_printdata_creality_print_7_thumbnail.py";
 
