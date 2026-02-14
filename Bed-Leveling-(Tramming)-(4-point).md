@@ -6,7 +6,7 @@ With the machine off, move all the wheels on the bed to compress the springs ful
 ## Step 2. 
 Back each out 1.5 - 2 turns.
 
-# Step 3. 
+## Step 3. 
 Turn on machine. You can start here if you have leveled / trammed while doing 1 and 2 before.
 
 ## Step 4.
@@ -77,7 +77,7 @@ Home Z
 >
 > ***between the up and down arrows***
 
-# Step 13.
+## Step 13.
 Go into manual level.
 
 > [!IMPORTANT]
