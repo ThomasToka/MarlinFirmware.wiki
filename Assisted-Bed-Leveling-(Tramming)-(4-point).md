@@ -1,55 +1,129 @@
 Assisted Bed Leveling (Tramming) (4 point)
 
+Step 1.
+---
+ With the machine off, move all the wheels on the bed to compress the springs fully, until you cannot turn them anymore, but do not force them or you can break them
 
-1. With the machine off, move all the wheels on the bed to compress the springs fully, until you cannot turn them anymore, but do not force them or you can break them
-![IMG_20240128_131732334](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/cbad615f-ef64-4185-a337-d12141c8343c)
+![1_springs](https://github.com/user-attachments/assets/06fcfdb3-9c3d-4a84-8942-fdad9ec1d067)
 
-2. Back each out 1.5 - 2 turns
+Step 2.
+---
+Back each out 1.5 - 2 turns
 
-3. Turn on machine. You can start here if you have leveled / trammed while doing 1 and 2 before.
+Step 3.
+---
+Turn on machine. You can start here if you have leveled / trammed while doing 1 and 2 before.
 
-4. Warm the bed to the temp you are using or 60 C
-5. Warm the nozzle to the temp you are using or 200 C. You can click on the blue numbers on the home screen to set the temps.
-![IMG_20240128_131848860](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/6755e7e5-82e5-49e0-8aaf-1afbf101cc40)
-![IMG_20240128_132146668](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/049e58a5-c319-4c21-9da2-cf5294bde45b)
+Step 4.
+---
+Warm the bed to the temp you are using or 60 C
 
-6. Wait 10-15 minutes after everything is to temp
+Step 5.
+---
+Warm the nozzle to the temp you are using or 200 C. You can click on the blue numbers on the home screen to set the temps.
 
-7. Home Z (ready > home button between up and down)
-![IMG_20240128_133621671](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/c6d8f26f-f52c-4990-86cf-e9711337e19e)
-![IMG_20240128_133624153](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/93207d93-866a-48fe-91ee-1564283c6378)
-![IMG_20240128_133647374](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/a66acfcc-a164-48fb-865d-f821f7b99c90)
+![main_screen_5a](https://github.com/user-attachments/assets/fa523f69-9284-48e9-bd84-88013286b454)
 
-8. Go into manual level (do not go into CR touch)
-![IMG_20240128_133710364](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/abdfc476-e0ec-462b-bd44-660e4e96012f)
-![IMG_20240128_133719526](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/d379e418-30b8-4cb8-9f9d-831c9a1f49fd)
-![IMG_20240128_133734779](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/a8096ce6-1987-4bb7-9ee5-f62829a04dfd)
+![main_screen_5b](https://github.com/user-attachments/assets/2d08433e-6281-44ab-8538-e7a554687fb0)
 
-9. Adjust z offset on point 1 using the paper trick or a feeler gauge of 0.1 mm
-![IMG_20240128_133846745](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/9b4417d7-cff0-45c7-a02d-b01f14ce13ed)
+Step 6.
+---
+Wait 10-15 minutes after everything is to temp
+
+Step 7.
+---
+ Home Z 
+
+> [!TIP]
+> **Ready -> Home Button**
+>
+> ***between the up and down arrows***
+
+![7a_main_screen_ready](https://github.com/user-attachments/assets/a9957665-80f7-40ff-9b86-6f9426d0898c)
+
+![7b_auto_home](https://github.com/user-attachments/assets/37a75b66-e0c1-46b1-a1c5-6d07c9c45951)
+
+![7c_ready_axis_move_home](https://github.com/user-attachments/assets/d3b74cf9-c4a9-4c41-b68d-533ce84ae7c7)
+
+Step 8.
+---
+Go into manual level. (AUX. LVL.)
+
+> [!IMPORTANT]
+> ***do not go into CR touch***
+
+![8a_main_screen_settings](https://github.com/user-attachments/assets/3bf47d1c-7d5c-4602-a83e-053968299c44)
+
+![8b_settings_screen_level](https://github.com/user-attachments/assets/61c7e491-9d13-4ec9-b56a-a5750f9144a6)
+
+![8c_leveling_screen_manual](https://github.com/user-attachments/assets/526e9c44-1567-4b51-ad58-62a2c5d25c02)
+
+Step 9.
+---
+Adjust z offset on point 1 using the paper trick or a feeler gauge of 0.1 mm
+
+![9a_manual_leveling](https://github.com/user-attachments/assets/c91943cd-2efe-4f80-b0b0-495d730a4f7d)
+
 Press the up arrow on 0.05 until you can see space between the bed and nozzle. Slide the paper / feeler gauge under the nozzle and press the down on 0.05 or 0.01 while moving the paper / feeler gauge. Adjust the z offset until you feel slight resistance on the paper / feeler gauge as you pull on it while keeping it straight.
-![IMG_20240128_133904690](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/512fd488-a3ed-4536-b762-04570753fa7a)
 
-10. Go into manual CR touch level, than "Assisted", and run "autorun". Adjust until the points are all close to each other. Each cornter will tell you an estimated fractions of a turn to bring into level. Keep running "Autorun" and adjusting until the points are close and the "Down/Up" tells you "0 turns & 0 minutes". Spend as much time on this as possible to get the 4 corner points as close as possible. This will pay off when going to print. The adjustments will get smaller and smaller as you go along. (If points 2, 3, and 4 are lower than point 1 but close to each other, then you can lower point 1 to maintain tightness of the springs. Point 1 is what the other three are compared to for the turns/mins listed after an autorun.)
-![IMG_20240128_133944878](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/d357cc9e-1e45-451f-bc9a-00b3f2a98ca4)
-![IMG_20240128_133951540](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/e0ebaacc-4489-49be-a972-4118d34f0ce7)
-![IMG_20240128_133956552](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/529cfd3d-5a8d-4291-a44e-1f64fed4c8f0)
-![IMG_20240128_133958432](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/5f669831-7937-4f47-a943-fed8063a3abf)
-![IMG_20240128_134115310](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/75a52880-4e9b-4c98-ad64-63ea9cf60005)
-![IMG_20240128_193831309](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/ac075737-0f22-45b4-8cdc-585f2b30396e)
+![9b_paper_trick_extruder](https://github.com/user-attachments/assets/ebde57af-e510-4140-833b-20fd111b83c9)
 
-11. Run the autorun on the CR touch a few times and watch the numbers. They should stay close to each other and not jump around by large margins. They will change every single time you run the autorun, but as long as they stay close you should be good to go.
+Step 10.
+---
+Go into Manual CR-Touch level, then ***"Assisted"***, and run ***"Autorun"***. Adjust until the points are all close to each other. Each corner will tell you an estimated fractions of a turn to bring into level. These will be given in turns and minutes. Think of the minutes as you would the movement of the minute hand on a clock face. (e.g., 15 minutes = 1/4 turn)
 
-12. Home Z (ready > home button between up and down)
+Keep running ***"Autorun"*** and adjusting until the points are close and the "Down/Up" tells you "0 turns & 0 minutes". 
 
-13. Go into manual level (do not go into CR touch)
+> [!TIP]
+> Spend as much time on this as possible to get the 4 corner points as close as possible. This will pay off when going to print. The adjustments will get smaller and smaller as you go along. 
+>
+> If points 2, 3, and 4 are lower than point 1 but close to each other, then you can lower point 1 to maintain tightness of the springs. Point 1 is what the other three are compared to for the turns/mins listed after an autorun.
 
-14. Adjust z offset on point 1 using the paper trick or a feeler gauge of 0.1 mm
+![10a_manual_cr_touch](https://github.com/user-attachments/assets/dd6094a5-d9f9-46e1-975f-df2ff9370426)
 
-15. Go into auto level and run it
-![IMG_20240128_194210127](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/b91434c6-bbad-4ed3-8a7b-a2ca1d0e3976)
-![IMG_20240128_201214339](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/8e31b941-a72a-4ab7-a6e4-d63bed315d22)
+![10b_cr_touch_assisted](https://github.com/user-attachments/assets/a1e59e64-2ddd-4b7c-9ea4-4b04534d8c55)
 
-16. Go and print what you are printing. Use "M420 S1 Z10" after "G28" in your gcode to use the saved mesh taken in step 15, or use "G29" after "G28" in your gcode to take a new mesh every time you print. I suggest printing 3D Benchy (https://www.thingiverse.com/thing:763622) (at least the first 4 layers) and checking the words on the bottom to verify your z offset. Below is a example of the z offset being perfect. You may see the lines in the first layer. You should be able to catch your finger nail in the lettering. If you are unable to catch your finger nail in the lettering and/or the lettering looks thinner than the given image, then the nozzle is too close to the bed. Adjust the z offset by raising it by 0.05 and print again. If the lines in the very first layer have space between them, then the nozzle is too far from the bed. Adjust the z offset by lowering it by 0.05 and print again. You can use 0.01 to fine tune the z offset to your liking.
-![IMG_20230929_175854293](https://github.com/ThomasToka/MarlinFirmware/assets/1350201/6e6e7991-4b34-43d6-9bf1-2ee86125d97d)
-(ignore the cat hair...)
+![10c_assisted_feedback](https://github.com/user-attachments/assets/c584472a-a422-4fab-ba50-b1064df885e9)
+
+![10d_0_turns_needed](https://github.com/user-attachments/assets/7c6e1ff2-edac-4eea-aa73-ba1a0b3079fe)
+
+Step 11.
+---
+Run the autorun on the CR touch a few times and watch the numbers. They should stay close to each other and not jump around by large margins. They will change every single time you run the autorun, but as long as they stay close you should be good to go.
+
+Step 12.
+---
+Home Z 
+
+> [!TIP]
+> **Ready -> Home Button**
+>
+> ***between the up and down arrows***
+
+Step 13.
+---
+Go into manual level. (AUX. LVL.)
+
+> [!IMPORTANT]
+> ***do not go into CR touch***
+
+Step 14.
+---
+Adjust z offset on point 1 using the paper trick or a feeler gauge of 0.1 mm
+
+Step 15.
+---
+Go into auto level and run it
+
+![15a_auto_level](https://github.com/user-attachments/assets/fc12f223-a96f-4e04-acee-1e4913f3c022)
+
+![15b_auto_level_start](https://github.com/user-attachments/assets/db1e8848-7be8-4863-a8d0-599fcb4ff1c7)
+
+STEP 16. 
+---
+Go and print what you are printing. Use `M420 S1 Z10` after `G28` in your gcode to use the saved mesh taken in step 15, or use `G29` after `G28` in your gcode to take a new mesh every time you print. I suggest printing [3D Benchy](https://www.thingiverse.com/thing:763622) (at least the first 4 layers) and checking the words on the bottom to verify your Z offset. Below is a example of the Z offset being perfect. You may see the lines in the first layer. You should be able to catch your finger nail in the lettering. If you are unable to catch your finger nail in the lettering and/or the lettering looks thinner than the given image, then the nozzle is too close to the bed. Adjust the Z offset by raising it by 0.05 and print again. If the lines in the very first layer have space between them, then the nozzle is too far from the bed. Adjust the Z offset by lowering it by 0.05 and print again. You can use 0.01 to fine tune the Z offset to your liking.
+
+![16a_benchy_test](https://github.com/user-attachments/assets/a93395a7-9820-40a7-9bb2-826f5d284f5d)
+
+> [!NOTE]
+> *ignore the cat hair...*
