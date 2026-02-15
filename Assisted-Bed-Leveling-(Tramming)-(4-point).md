@@ -1,5 +1,3 @@
-Assisted Bed Leveling (Tramming) (4 point)
-
 Step 1.
 ---
  With the machine off, move all the wheels on the bed to compress the springs fully, until you cannot turn them anymore, but do not force them or you can break them
