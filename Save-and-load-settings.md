@@ -1,31 +1,56 @@
+# Important Information
+
+### v025
+
 As of v025 MARLIN-E3S1PROFORK-BYTT is capable of saving and loading settings from a file (SETTINGS.GCO) located on the sd card.
+
+### v027
 
 As of v027 MARLIN-E3S1PROFORK-BYTT is capable of saving and loading the leveling paramters (not the mesh itself) with the M19 function.
 
-v034 and v035 of MARLIN-E3S1PROFORK-BYTT have smooth linear advance with a TAU of 0.020 enabled by default. Read more about it here: https://github.com/MarlinFirmware/Marlin/pull/27710
-v036 removed it again as it is broken upstream.
+> [!NOTE]
+> v034 and v035 of MARLIN-E3S1PROFORK-BYTT have smooth linear advance with a TAU of 0.020 enabled by default. Read more about it here: > https://github.com/MarlinFirmware/Marlin/pull/27710
+> v036 removed it again as it is broken upstream.
 
-Important: If you upgrade from v034 or v035: Update your SETTINGS.GCO and remove the TAU from M900:
+> [!IMPORTANT]
+> If you upgrade from v034 or v035: Update your SETTINGS.GCO and remove the TAU from M900:
+> 
+> - before v034:
+>
+> `M900 K0.035`
+>
+> - v034 and v035:
+>
+> `M900 K0.035 TAU0.020`
+>
+> - as of v036:
+>
+>  `M900 K0.035`
 
-- before v034:
-M900 K0.035
-- v034 and v035:
-M900 K0.035 TAU0.020
-- as of v036:
-M900 K0.035
 
 If you upgrade from v033 or before nothing has to be changed.
 
-Maybe sometime i will add it again.
+Maybe sometime I will add it again.
+
+# Save/Load
 
 With this you can load your old settings from this file after a upgrade on the "Restore All Set." site (Settings -> ADV.Set -> Restore All Set.). 
 The save is done on the same site.
 
-Please load the settings always twice. As one load does not populate them to the display correctly.
+<img width="600" height="800" alt="load_save_settings" src="https://github.com/user-attachments/assets/ab0d9c24-e30c-4670-a131-6740fa1c8461" />
+
+
+> [!IMPORTANT]
+> Please load the settings always twice. As one load does not populate them to the display correctly.
+
+Pressing the *Load settings* button loads the settings. The screen will not change. To exit, Press the No button.
 
 Save works on the first press without problems.
 
 The mesh can not be saved to the SETTINGS.GCO or restored from it. You still have to do a autoleveling run after a firmware upgrade. A save of the mesh to the eeprom is done automatically after a autoleveling run.
+
+
+# SETTINGS.GCO
 
 The SETTINGS.GCO covers the following variables:
 
