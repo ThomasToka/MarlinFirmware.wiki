@@ -12,7 +12,9 @@ This is how you make the gcode preview work in your slicer so it is persistant i
 
 - install python 3 over the Windows App Store or in case of an other OS with your favorite method
 
-- install Pillow in your administrative cmd or shell with "pip install Pillow"
+- ***NEW*** Starting 5th May 2026 the scripts install the needed pip Pillow package automatically. 
+
+- ***OLD*** usually you can skip this step: install Pillow in your administrative cmd or shell with "pip install Pillow"
 
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/3d63ebc4-aba7-4d10-b93a-9f002db735fc)
 
@@ -94,10 +96,11 @@ There is no M73 script needed. Its already inbuild and can be activated on deman
 
 - install python 3 over the Windows App Store or like in case of an other OS with your favorite method
 
-- install Pillow in your administrative cmd or shell with "pip install Pillow"
+- ***NEW*** Starting 5th May 2026 the scripts install the needed pip Pillow package automatically. 
+
+- ***OLD*** usually you can skip this step: install Pillow in your administrative cmd or shell with "pip install Pillow"
 
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/3d63ebc4-aba7-4d10-b93a-9f002db735fc)
-
 
 - download the gcode manipulation script and put it in "C:\Users\YOURUSER\AppData\Roaming\OrcaSlicer\user\default\process"
 
@@ -151,7 +154,9 @@ python3 ~/Desktop/E3S1PROFORKBYTT_printdata_orcaslicer_v19_thumbnail.py
 
 - install python 3 over the Windows App Store
 
-- install Pillow in your administrative cmd or shell with "pip install Pillow"
+- ***NEW*** Starting 5th May 2026 the scripts install the needed pip Pillow package automatically. 
+
+- ***OLD*** usually you can skip this step: install Pillow in your administrative cmd or shell with "pip install Pillow"
 
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/3d63ebc4-aba7-4d10-b93a-9f002db735fc)
 
@@ -182,7 +187,9 @@ Example for copy and paste (change accordingly for your user and python3.exe fol
 
 - install python 3 over the Windows App Store or like in case of an other OS with your favorite method
 
-- install Pillow in your administrative cmd or shell with "pip install Pillow"
+- ***NEW*** Starting 5th May 2026 the scripts install the needed pip Pillow package automatically. 
+
+- ***OLD*** usually you can skip this step: install Pillow in your administrative cmd or shell with "pip install Pillow"
 
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/3d63ebc4-aba7-4d10-b93a-9f002db735fc)
 
@@ -222,7 +229,9 @@ python3 ~/Desktop/E3S1PROFORKBYTT_printdata_creality_print_6_thumbnail.py
 
 - install python 3 over the Windows App Store or like in case of an other OS with your favorite method
 
-- install Pillow in your administrative cmd or shell with "pip install Pillow"
+- ***NEW*** Starting 5th May 2026 the scripts install the needed pip Pillow package automatically. 
+
+- ***OLD*** usually you can skip this step: install Pillow in your administrative cmd or shell with "pip install Pillow"
 
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/3d63ebc4-aba7-4d10-b93a-9f002db735fc)
 
@@ -266,7 +275,9 @@ If Bambu Studio devs add a possiblity to set the size like orca does i will adju
 
 - install python 3 over the Windows App Store or like in case of an other OS with your favorite method
 
-- install Pillow in your administrative cmd or shell with "pip install Pillow"
+- ***NEW*** Starting 5th May 2026 the scripts install the needed pip Pillow package automatically. 
+
+- ***OLD*** usually you can skip this step: install Pillow in your administrative cmd or shell with "pip install Pillow"
 
 ![grafik](https://github.com/ThomasToka/MarlinFirmware/assets/117008525/3d63ebc4-aba7-4d10-b93a-9f002db735fc)
 
@@ -393,7 +404,6 @@ https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/OctoPrint-E3
 - go to the plugin
 - scan your folder for thumbnails.
 - enjoy thumbnails in octoprint
-
 
 ### Appendix 4: Dacai displays
 
