@@ -36,7 +36,7 @@ Step 7. Home Z
 > [!TIP]
 > **Ready -> Home Button**
 >
-> ***between the up and down arrows***
+> ***Bottom to the right***
 
 ![7a_main_screen_ready](https://github.com/user-attachments/assets/a9957665-80f7-40ff-9b86-6f9426d0898c)
 
