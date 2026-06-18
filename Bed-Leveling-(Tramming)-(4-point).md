@@ -35,7 +35,7 @@ Home Z.
 > [!TIP]
 > **Ready -> Home Button**
 >
-> ***between the up and down arrows***
+> ***Bottom to the right***
 
 ![7a_main_screen_ready](https://github.com/user-attachments/assets/a9957665-80f7-40ff-9b86-6f9426d0898c)
 
@@ -94,7 +94,7 @@ Home Z
 > [!TIP]
 > **Ready -> Home Button**
 >
-> ***between the up and down arrows***
+> ***Bottom to the right***
 
 Step 13. Manual Menu
 ---
@@ -118,7 +118,7 @@ Go into auto level and run it.
 
 STEP 16. Test print
 ---
-Go and print what you are printing. Use `M420 S1 Z10` after `G28` in your gcode to use the saved mesh taken in step 15, or use `G29` after `G28` in your gcode to take a new mesh every time you print. I suggest printing [3D Benchy](https://www.thingiverse.com/thing:763622) (at least the first 4 layers) and checking the words on the bottom to verify your Z offset. Below is a example of the Z offset being perfect. You may see the lines in the first layer. You should be able to catch your finger nail in the lettering. If you are unable to catch your finger nail in the lettering and/or the lettering looks thinner than the given image, then the nozzle is too close to the bed. Adjust the Z offset by raising it by 0.05 and print again. If the lines in the very first layer have space between them, then the nozzle is too far from the bed. Adjust the Z offset by lowering it by 0.05 and print again. You can use 0.01 to fine tune the Z offset to your liking.
+Go and print what you are printing. Use `M420 S1 Z10` after `G28` in your gcode to use the saved mesh taken in step 15, or use `G29` after `G28` in your gcode to take a new mesh every time you print (time wasted taking new mesh every print and not recommended). I suggest printing [3D Benchy](https://www.thingiverse.com/thing:763622) (at least the first 4 layers) and checking the words on the bottom to verify your Z offset. Below is a example of the Z offset being perfect. You may see the lines in the first layer. You should be able to catch your finger nail in the lettering. If you are unable to catch your finger nail in the lettering and/or the lettering looks thinner than the given image, then the nozzle is too close to the bed. Adjust the Z offset by raising it by 0.05 and print again. If the lines in the very first layer have space between them, then the nozzle is too far from the bed. Adjust the Z offset by lowering it by 0.05 and print again. You can use 0.01 to fine tune the Z offset to your liking.
 
 ![16a_benchy_test](https://github.com/user-attachments/assets/a93395a7-9820-40a7-9bb2-826f5d284f5d)
 
