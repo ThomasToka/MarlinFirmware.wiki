@@ -143,3 +143,45 @@ firmware-20250717-214027-E3S1Pro-abl-v034.bin
 firmware-20250717-214027-E3S1Pro-abl-v034.bin
 ```
 Hope it is clear that it only remembers the last flashed filename!
+
+## Appendix 4: E3S1PROFORKBYTTFORMATTER
+
+Windows:
+I have created a powershell script to check and format the sdcard.
+
+https://github.com/ThomasToka/MarlinFirmware/blob/Firmware-Binaries/E3S1PROFORKBYTTFORMATTER.ps1
+
+The output is like this:
+```
+PS C:\Users\master\Desktop> .\E3S1PROFORKBYTTFORMATTER.ps1
+
+USB disks:
+---------
+
+Disk 1
+ Size : 7.5 GB
+ Style: MBR
+ FS   :
+ Cluster Size : 0
+
+Disk number to format: 1
+Erase disk  (YES): YES
+
+Done.
+
+Format summary:
+---------------
+Disk 1
+ Size : 7.5 GB
+ Style: MBR
+ Drive: D:
+ FS   : FAT32
+ Cluster Size : 4096
+```
+
+
+MacOS:
+TODO
+
+Linux:
+TODO
